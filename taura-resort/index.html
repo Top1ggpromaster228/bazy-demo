@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Taura Resort — демо сайта</title>
+<meta name="description" content="Демо-версия сайта: Горный бутик-отель на 4 гектарах берёзового леса">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oranienbaum&display=swap" rel="stylesheet">
+<style>
+:root{ --bg:#f4f6f1;--ink:#1c2a24;--mute:#5c6b63;--line:#d3dbd2;--card:#e5ebe2;--accent:#c8472b;--on-accent:#ffffff;--deep:#23443a;--on-deep:#eef4ee;--sky:linear-gradient(#cfe3ea,#f3ead9 75%);--on-sky:#16302a;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9.5l4 4 8-9' fill='none' stroke='%23ffffff' stroke-width='2.6'/%3E%3C/svg%3E") }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif}
+h1,h2{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.demo{background:#17201d;color:#e8ece9;font-size:13px;padding:8px 20px;text-align:center}
+.hero{position:relative;min-height:min(820px,94svh);background:var(--sky);color:var(--on-sky);overflow:hidden}
+.hero svg{position:absolute;inset:auto 0 0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;padding-top:clamp(36px,7vh,72px)}
+h1{font-size:clamp(56px,11vw,138px);letter-spacing:-.015em}
+.lead{font-size:clamp(18px,2.1vw,23px);line-height:1.4;max-width:32em;margin:18px 0 26px;text-wrap:pretty}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;padding:15px 24px;font:600 17px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.facts{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.facts div{flex:1 1 220px;padding:26px 20px 26px 0}
+.facts b{display:block;font:400 30px/1.15 Oranienbaum,serif}
+.facts span{color:var(--mute);font-size:15px}
+.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:56px;padding-block:72px;align-items:start}
+h2{font-size:clamp(36px,5vw,58px)}
+.hint{color:var(--mute);margin:14px 0 22px;max-width:36em}
+.zone{display:flex;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line);cursor:pointer}
+.zone:last-child{border-bottom:1px solid var(--line)}
+.zone input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:8px;cursor:pointer}
+.zone input:checked{background:var(--accent) var(--tick) center/18px no-repeat;border-color:var(--accent)}
+.zone b{display:block;font:400 27px/1.15 Oranienbaum,serif}
+.zone small{color:var(--mute);font-size:15px}
+.req{position:sticky;top:20px;background:var(--card);border-radius:18px;padding:24px}
+.req h3{margin:0 0 16px;font-size:20px;font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{font-size:14px;color:var(--mute);display:block}
+label.f input{width:100%;min-width:0;margin-top:5px;height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:500 16px "Golos Text",sans-serif;background:var(--bg);color:var(--ink)}
+.chat{background:#e6ddd2;border-radius:12px;padding:16px;margin:16px 0}
+.chat p{background:#d9fdd3;color:#111b21;border-radius:10px 2px 10px 10px;margin:0 0 0 24px;padding:10px 12px;font-size:15px;line-height:1.42;white-space:pre-line;overflow-wrap:anywhere}
+.req .btn{width:100%;text-align:center}
+.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+.photos{background:var(--deep);color:var(--on-deep);padding-block:72px}
+.photos p{max-width:38em;margin:16px 0 30px}
+.slots{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}
+.slot{height:290px;border-radius:14px;border:1.5px dashed currentColor;display:flex;align-items:end;padding:18px;font-size:16px}
+.way{padding-block:72px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:end}
+.way p{margin:16px 0 0;font-size:20px}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
+.bar{display:none}
+@media(max-width:820px){
+ .plan{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
+ .req{position:static;padding:20px;margin-inline:-6px}
+ .slots{grid-template-columns:1fr 1fr}.slot{height:170px}.slot:first-child{grid-column:1/-1}
+ .facts div{flex-basis:100%;padding:16px 0}.facts div+div{border-top:1px solid var(--line)}
+ .photos,.way{padding-block:52px}
+ .hero{min-height:min(720px,88svh)}
+ .bar{display:block;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transition:transform .2s}
+ .bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
+</style>
+</head>
+<body>
+<div class="demo">Демо для Taura Resort, не официальный сайт</div>
+<header class="hero"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="999" cy="413" r="66" fill="#fff6dd"/><polygon fill="#a9c3c6" points="-40,900 -40,433 129,629 258,518 395,639 548,467 669,626 820,503 1001,576 1144,488 1294,615 1479,500 1599,601 1700,900"/><polygon fill="#7fa39f" points="-40,900 -40,594 83,646 224,529 309,671 415,592 548,689 708,534 855,689 994,538 1102,688 1214,519 1329,652 1484,571 1625,640 1700,900"/><polygon fill="#4d7a6c" points="-40,900 -40,645 85,705 217,667 348,717 441,648 547,721 653,668 746,741 893,638 982,718 1054,645 1167,712 1296,631 1387,705 1477,629 1557,724 1668,664 1700,900"/><polygon fill="#2c5546" points="-40,900 -40,738 45,780 140,738 209,783 308,741 399,791 489,727 587,793 682,727 777,776 838,710 932,791 1030,739 1140,777 1215,714 1321,779 1395,738 1477,770 1588,715 1654,781 1700,900"/><path fill="#23443a" d="M1576 698l23 48h-11l21 66h-64l21 -66h-11z"/><path fill="#23443a" d="M559 691l24 51h-12l22 70h-68l22 -70h-12z"/><path fill="#23443a" d="M1582 705l21 45h-11l19 62h-60l19 -62h-11z"/><path fill="#23443a" d="M563 675l27 58h-14l25 79h-77l25 -79h-14z"/><path fill="#23443a" d="M510 737l15 32h-8l14 44h-42l14 -44h-8z"/><path fill="#23443a" d="M1229 689l25 52h-12l22 71h-69l22 -71h-12z"/><path fill="#23443a" d="M1143 699l23 47h-11l20 66h-63l20 -66h-11z"/><path fill="#23443a" d="M237 739l15 31h-7l13 42h-41l13 -42h-7z"/><path fill="#23443a" d="M1416 682l26 55h-13l23 75h-73l23 -75h-13z"/><path fill="#23443a" d="M425 705l21 45h-11l19 62h-60l19 -62h-11z"/><path fill="#23443a" d="M596 712l20 42h-10l18 58h-56l18 -58h-10z"/><path fill="#23443a" d="M1160 682l26 55h-13l23 75h-73l23 -75h-13z"/><path fill="#23443a" d="M1377 704l22 45h-11l19 63h-60l19 -63h-11z"/><path fill="#23443a" d="M155 677l27 57h-14l24 78h-76l24 -78h-14z"/><path fill="#23443a" d="M402 667l29 61h-14l26 84h-81l26 -84h-14z"/><path fill="#23443a" d="M1416 663l30 63h-15l27 86h-83l27 -86h-15z"/><path fill="#23443a" d="M1141 704l22 45h-11l19 63h-60l19 -63h-11z"/><path fill="#23443a" d="M1398 715l19 41h-10l17 56h-54l17 -56h-10z"/><path fill="#23443a" d="M1069 710l20 43h-10l18 59h-57l18 -59h-10z"/><path fill="#23443a" d="M140 708l21 44h-10l19 60h-58l19 -60h-10z"/><path fill="#23443a" d="M1167 719l19 39h-9l17 54h-52l17 -54h-9z"/><path fill="#23443a" d="M130 741l14 30h-7l13 41h-40l13 -41h-7z"/><path fill="#23443a" d="M1071 704l22 45h-11l19 63h-60l19 -63h-11z"/><path fill="#23443a" d="M1107 675l27 58h-14l25 79h-77l25 -79h-14z"/><path fill="#23443a" d="M1242 674l28 58h-14l25 80h-77l25 -80h-14z"/><path fill="#23443a" d="M1212 738l15 31h-7l13 43h-41l13 -43h-7z"/><path fill="#23443a" d="M0 806Q420 770 800 792T1600 780V900H0z"/><g transform="translate(800 812)"><path fill="#8a5a3c" d="M-165-100H165V0H-165z"/><path fill="#2c5546" d="M-200-96L-120-190H120L200-96z"/><path fill="#ffd98a" d="M-135-72H-75V-26H-135zM75-72H135V-26H75zM-26-80H26V0H-26z"/></g><path fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".55" d="M880 612q-26-34 4-62t2-66"/></svg>
+ <div class="wrap"><h1>Taura Resort</h1><p class="lead">Горный бутик-отель на 4 гектарах берёзового леса</p><a class="btn" href="#plan">Собрать свой отдых</a></div>
+</header>
+<main>
+<div class="wrap facts"><div><b>4,9 из 5</b><span>рейтинг в 2ГИС, отзывов: 199</span></div><div><b>от 21 000 ₸</b><span>цена из карточки 2ГИС</span></div><div><b>Круглосуточно</b><span>Алматы, Алма-Арасан, 4а</span></div></div>
+<section class="wrap plan" id="plan">
+ <div><h2>Что вам забронировать?</h2><p class="hint">Отметьте всё, что нужно. Заявка соберётся сама.</p><div id="zones"><label class="zone"><input type="checkbox" value="Номер в отеле" checked><span><b>Номер в отеле</b><small>Всего 14 номеров, есть завтрак</small></span></label><label class="zone"><input type="checkbox" value="Ресторан" checked><span><b>Ресторан</b><small>Восточная и европейская кухня</small></span></label><label class="zone"><input type="checkbox" value="Баня"><span><b>Баня</b><small>После прогулки по лесу</small></span></label><label class="zone"><input type="checkbox" value="Беседки и топчаны"><span><b>Беседки и топчаны</b><small>Среди берёз</small></span></label><label class="zone"><input type="checkbox" value="Банкет"><span><b>Банкет</b><small>До 100 мест</small></span></label><label class="zone"><input type="checkbox" value="Детская комната"><span><b>Детская комната</b><small>И детское меню</small></span></label></div></div>
+ <form class="req" id="req">
+  <h3>Ваша заявка</h3>
+  <div class="row"><label class="f">Дата<input type="date" id="date"></label><label class="f">Гостей<input type="number" id="guests" min="1" max="2000" value="4" inputmode="numeric"></label></div>
+  <div class="chat"><p id="msg" aria-live="polite"></p></div>
+  <a class="btn" id="send" href="#" target="_blank" rel="noopener">Открыть заявку в WhatsApp</a>
+  <p class="note">Заявка откроется в WhatsApp базы с пометкой «Тест». Она уйдёт, только если нажать «Отправить».</p>
+ </form>
+</section>
+<section class="photos"><div class="wrap"><h2>Здесь будут ваши фото</h2><p>В готовой версии на этом месте и на первом экране стоят настоящие фотографии базы.</p><div class="slots"><div class="slot">Номер в отеле</div><div class="slot">Ресторан</div><div class="slot">Баня</div></div></div></section>
+<section class="wrap way"><div><h2>Как добраться</h2><p>Алматы, Алма-Арасан, 4а</p></div><div class="links"><a class="btn" href="https://2gis.kz/almaty/firm/9429940001542859" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a href="https://instagram.com/taura.resort" target="_blank" rel="noopener">Instagram</a></div></section>
+</main>
+<footer><div class="wrap">Демо подготовил Батрахан. Сведения взяты из открытых карточек 2ГИС и Instagram 15 декабря 2026 года, перед запуском их нужно сверить с базой.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#req">Перейти к заявке</a></div>
+<script>
+const WA="77020071131",TEL="",NAME="Taura Resort";
+const $=id=>document.getElementById(id),d=$('date');
+const iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const now=new Date();d.min=iso(now);const sat=new Date(now);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7||7));d.value=iso(sat);
+function upd(){
+ const z=[...document.querySelectorAll('#zones input:checked')].map(i=>i.value);
+ const day=d.value?new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'}):'дату уточню';
+ const t=`Здравствуйте! Хочу забронировать отдых в ${NAME}.\n\nЧто нужно: ${z.length?z.map(x=>x.replace(/^[А-ЯЁ](?=[а-яё])/,c=>c.toLowerCase())).join(', '):'подскажите варианты'}\nКогда: ${day}\nГостей: ${$('guests').value||'уточню'}\n\nЕсть ли места и сколько это будет стоить?`;
+ $('msg').textContent=t;
+ $('send').href=WA?`https://wa.me/${WA}?text=${encodeURIComponent('[Тест с демо-сайта] '+t)}`:`tel:+${TEL}`;
+}
+document.addEventListener('input',upd);$('req').addEventListener('submit',e=>e.preventDefault());upd();
+new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('req'));
+</script>
+</body>
+</html>

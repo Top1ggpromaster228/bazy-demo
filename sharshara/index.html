@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sharshara — демо сайта</title>
+<meta name="description" content="Демо-версия сайта: A-frame домик, сакская баня и шашлык в ущелье Алма-Арасан">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oranienbaum&display=swap" rel="stylesheet">
+<style>
+:root{ --bg:#f4f6f1;--ink:#1c2a24;--mute:#5c6b63;--line:#d3dbd2;--card:#e5ebe2;--accent:#c8472b;--on-accent:#ffffff;--deep:#23443a;--on-deep:#eef4ee;--sky:linear-gradient(#cfe3ea,#f3ead9 75%);--on-sky:#16302a;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9.5l4 4 8-9' fill='none' stroke='%23ffffff' stroke-width='2.6'/%3E%3C/svg%3E") }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif}
+h1,h2{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.demo{background:#17201d;color:#e8ece9;font-size:13px;padding:8px 20px;text-align:center}
+.hero{position:relative;min-height:min(820px,94svh);background:var(--sky);color:var(--on-sky);overflow:hidden}
+.hero svg{position:absolute;inset:auto 0 0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;padding-top:clamp(36px,7vh,72px)}
+h1{font-size:clamp(56px,11vw,138px);letter-spacing:-.015em}
+.lead{font-size:clamp(18px,2.1vw,23px);line-height:1.4;max-width:32em;margin:18px 0 26px;text-wrap:pretty}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;padding:15px 24px;font:600 17px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.facts{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.facts div{flex:1 1 220px;padding:26px 20px 26px 0}
+.facts b{display:block;font:400 30px/1.15 Oranienbaum,serif}
+.facts span{color:var(--mute);font-size:15px}
+.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:56px;padding-block:72px;align-items:start}
+h2{font-size:clamp(36px,5vw,58px)}
+.hint{color:var(--mute);margin:14px 0 22px;max-width:36em}
+.zone{display:flex;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line);cursor:pointer}
+.zone:last-child{border-bottom:1px solid var(--line)}
+.zone input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:8px;cursor:pointer}
+.zone input:checked{background:var(--accent) var(--tick) center/18px no-repeat;border-color:var(--accent)}
+.zone b{display:block;font:400 27px/1.15 Oranienbaum,serif}
+.zone small{color:var(--mute);font-size:15px}
+.req{position:sticky;top:20px;background:var(--card);border-radius:18px;padding:24px}
+.req h3{margin:0 0 16px;font-size:20px;font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{font-size:14px;color:var(--mute);display:block}
+label.f input{width:100%;min-width:0;margin-top:5px;height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:500 16px "Golos Text",sans-serif;background:var(--bg);color:var(--ink)}
+.chat{background:#e6ddd2;border-radius:12px;padding:16px;margin:16px 0}
+.chat p{background:#d9fdd3;color:#111b21;border-radius:10px 2px 10px 10px;margin:0 0 0 24px;padding:10px 12px;font-size:15px;line-height:1.42;white-space:pre-line;overflow-wrap:anywhere}
+.req .btn{width:100%;text-align:center}
+.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+.photos{background:var(--deep);color:var(--on-deep);padding-block:72px}
+.photos p{max-width:38em;margin:16px 0 30px}
+.slots{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}
+.slot{height:290px;border-radius:14px;border:1.5px dashed currentColor;display:flex;align-items:end;padding:18px;font-size:16px}
+.way{padding-block:72px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:end}
+.way p{margin:16px 0 0;font-size:20px}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
+.bar{display:none}
+@media(max-width:820px){
+ .plan{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
+ .req{position:static;padding:20px;margin-inline:-6px}
+ .slots{grid-template-columns:1fr 1fr}.slot{height:170px}.slot:first-child{grid-column:1/-1}
+ .facts div{flex-basis:100%;padding:16px 0}.facts div+div{border-top:1px solid var(--line)}
+ .photos,.way{padding-block:52px}
+ .hero{min-height:min(720px,88svh)}
+ .bar{display:block;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transition:transform .2s}
+ .bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
+</style>
+</head>
+<body>
+<div class="demo">Демо для Sharshara, не официальный сайт</div>
+<header class="hero"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="1000" cy="395" r="66" fill="#fff6dd"/><polygon fill="#a9c3c6" points="-40,900 -40,515 104,593 236,460 411,594 577,430 740,566 890,437 990,588 1123,488 1247,593 1373,445 1509,605 1695,502 1700,900"/><polygon fill="#7fa39f" points="-40,900 -40,586 102,666 233,554 335,636 494,548 649,657 750,526 861,654 956,523 1050,675 1177,537 1272,689 1415,538 1508,667 1594,578 1700,900"/><polygon fill="#4d7a6c" points="-40,900 -40,669 88,702 216,628 312,714 414,643 487,707 559,621 688,718 784,635 928,705 1043,645 1133,705 1251,651 1332,743 1444,615 1539,729 1678,668 1700,900"/><polygon fill="#2c5546" points="-40,900 -40,731 41,773 102,718 168,795 291,718 404,772 526,716 590,767 677,738 778,777 888,742 976,795 1090,715 1195,771 1302,732 1370,784 1486,736 1600,794 1681,708 1700,900"/><path fill="#23443a" d="M90 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#23443a" d="M518 714l20 41h-10l18 57h-55l18 -57h-10z"/><path fill="#23443a" d="M438 666l29 61h-15l26 85h-82l26 -85h-15z"/><path fill="#23443a" d="M346 688l25 52h-12l22 72h-69l22 -72h-12z"/><path fill="#23443a" d="M1557 700l22 47h-11l20 65h-63l20 -65h-11z"/><path fill="#23443a" d="M43 673l28 58h-14l25 81h-78l25 -81h-14z"/><path fill="#23443a" d="M1452 700l22 47h-11l20 65h-63l20 -65h-11z"/><path fill="#23443a" d="M78 722l18 38h-9l16 52h-50l16 -52h-9z"/><path fill="#23443a" d="M1483 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#23443a" d="M1334 694l24 50h-12l21 68h-66l21 -68h-12z"/><path fill="#23443a" d="M464 684l26 54h-13l23 74h-72l23 -74h-13z"/><path fill="#23443a" d="M1542 728l17 35h-8l15 49h-47l15 -49h-8z"/><path fill="#23443a" d="M465 676l27 57h-14l24 79h-76l24 -79h-14z"/><path fill="#23443a" d="M140 669l29 60h-14l26 83h-80l26 -83h-14z"/><path fill="#23443a" d="M1366 679l27 56h-13l24 77h-74l24 -77h-13z"/><path fill="#23443a" d="M1337 690l24 51h-12l22 71h-68l22 -71h-12z"/><path fill="#23443a" d="M1206 673l28 58h-14l25 81h-78l25 -81h-14z"/><path fill="#23443a" d="M1096 710l20 43h-10l18 59h-57l18 -59h-10z"/><path fill="#23443a" d="M204 713l20 42h-10l18 57h-55l18 -57h-10z"/><path fill="#23443a" d="M558 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#23443a" d="M1014 675l27 58h-14l25 79h-77l25 -79h-14z"/><path fill="#23443a" d="M529 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#23443a" d="M66 703l22 46h-11l20 63h-61l20 -63h-11z"/><path fill="#23443a" d="M353 680l26 55h-13l24 77h-74l24 -77h-13z"/><path fill="#23443a" d="M141 699l23 47h-11l20 66h-63l20 -66h-11z"/><path fill="#23443a" d="M498 710l20 43h-10l18 59h-57l18 -59h-10z"/><path fill="#23443a" d="M0 806Q420 770 800 792T1600 780V900H0z"/><g transform="translate(700 806) scale(0.78)"><path fill="#8a5a3c" d="M0-190L115 0H-115z"/><path fill="#ffd98a" d="M0-140L72-14H-72z"/><path stroke="#8a5a3c" stroke-width="7" d="M0-140V-14M-46-60H46"/></g><g transform="translate(880 812) scale(1.05)"><path fill="#8a5a3c" d="M0-190L115 0H-115z"/><path fill="#ffd98a" d="M0-140L72-14H-72z"/><path stroke="#8a5a3c" stroke-width="7" d="M0-140V-14M-46-60H46"/></g></svg>
+ <div class="wrap"><h1>Sharshara</h1><p class="lead">A-frame домик, сакская баня и шашлык в ущелье Алма-Арасан</p><a class="btn" href="#plan">Собрать свой отдых</a></div>
+</header>
+<main>
+<div class="wrap facts"><div><b>5 из 5</b><span>рейтинг в 2ГИС, отзывов: 247</span></div><div><b>Цены</b><span>добавим ваш прайс</span></div><div><b>Часы уточняйте</b><span>Алматы, Алма-Арасан, 8</span></div></div>
+<section class="wrap plan" id="plan">
+ <div><h2>Что вам забронировать?</h2><p class="hint">Отметьте всё, что нужно. Заявка соберётся сама.</p><div id="zones"><label class="zone"><input type="checkbox" value="A-frame домик" checked><span><b>A-frame домик</b><small>Ночь в ущелье</small></span></label><label class="zone"><input type="checkbox" value="Сакская баня" checked><span><b>Сакская баня</b><small>С комнатой отдыха</small></span></label><label class="zone"><input type="checkbox" value="Банный чан"><span><b>Банный чан</b><small>На свежем воздухе</small></span></label><label class="zone"><input type="checkbox" value="Беседки"><span><b>Беседки</b><small>Для семьи или компании</small></span></label><label class="zone"><input type="checkbox" value="Кафе"><span><b>Кафе</b><small>Восточная и кавказская кухня, халал</small></span></label><label class="zone"><input type="checkbox" value="Завтрак"><span><b>Завтрак</b><small>Для тех, кто остался на ночь</small></span></label></div></div>
+ <form class="req" id="req">
+  <h3>Ваша заявка</h3>
+  <div class="row"><label class="f">Дата<input type="date" id="date"></label><label class="f">Гостей<input type="number" id="guests" min="1" max="2000" value="4" inputmode="numeric"></label></div>
+  <div class="chat"><p id="msg" aria-live="polite"></p></div>
+  <a class="btn" id="send" href="#" target="_blank" rel="noopener">Открыть заявку в WhatsApp</a>
+  <p class="note">Заявка откроется в WhatsApp базы с пометкой «Тест». Она уйдёт, только если нажать «Отправить».</p>
+ </form>
+</section>
+<section class="photos"><div class="wrap"><h2>Здесь будут ваши фото</h2><p>В готовой версии на этом месте и на первом экране стоят настоящие фотографии базы.</p><div class="slots"><div class="slot">A-frame домик</div><div class="slot">Сакская баня</div><div class="slot">Банный чан</div></div></div></section>
+<section class="wrap way"><div><h2>Как добраться</h2><p>Алматы, Алма-Арасан, 8</p></div><div class="links"><a class="btn" href="https://2gis.kz/almaty/firm/70000001037146371" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a href="https://instagram.com/sharshara_almaty" target="_blank" rel="noopener">Instagram</a></div></section>
+</main>
+<footer><div class="wrap">Демо подготовил Батрахан. Сведения взяты из открытых карточек 2ГИС и Instagram 15 декабря 2026 года, перед запуском их нужно сверить с базой.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#req">Перейти к заявке</a></div>
+<script>
+const WA="77471374945",TEL="",NAME="Sharshara";
+const $=id=>document.getElementById(id),d=$('date');
+const iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const now=new Date();d.min=iso(now);const sat=new Date(now);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7||7));d.value=iso(sat);
+function upd(){
+ const z=[...document.querySelectorAll('#zones input:checked')].map(i=>i.value);
+ const day=d.value?new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'}):'дату уточню';
+ const t=`Здравствуйте! Хочу забронировать отдых в ${NAME}.\n\nЧто нужно: ${z.length?z.map(x=>x.replace(/^[А-ЯЁ](?=[а-яё])/,c=>c.toLowerCase())).join(', '):'подскажите варианты'}\nКогда: ${day}\nГостей: ${$('guests').value||'уточню'}\n\nЕсть ли места и сколько это будет стоить?`;
+ $('msg').textContent=t;
+ $('send').href=WA?`https://wa.me/${WA}?text=${encodeURIComponent('[Тест с демо-сайта] '+t)}`:`tel:+${TEL}`;
+}
+document.addEventListener('input',upd);$('req').addEventListener('submit',e=>e.preventDefault());upd();
+new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('req'));
+</script>
+</body>
+</html>
