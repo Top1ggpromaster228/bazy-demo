@@ -1,112 +1,33 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Tobe Ecopark — демо сайта</title>
-<meta name="description" content="Демо-версия сайта: Домики, топчаны и баня в 7 минутах от Алматы">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oranienbaum&display=swap" rel="stylesheet">
-<style>
-:root{ --bg:#f4f6f1;--ink:#1c2a24;--mute:#5c6b63;--line:#d3dbd2;--card:#e5ebe2;--accent:#c8472b;--on-accent:#ffffff;--deep:#23443a;--on-deep:#eef4ee;--sky:linear-gradient(#cfe3ea,#f3ead9 75%);--on-sky:#16302a;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9.5l4 4 8-9' fill='none' stroke='%23ffffff' stroke-width='2.6'/%3E%3C/svg%3E") }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif}
-h1,h2{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.demo{background:#17201d;color:#e8ece9;font-size:13px;padding:8px 20px;text-align:center}
-.hero{position:relative;min-height:min(820px,94svh);background:var(--sky);color:var(--on-sky);overflow:hidden}
-.hero svg{position:absolute;inset:auto 0 0;width:100%;height:100%;display:block}
-.hero .wrap{position:relative;padding-top:clamp(36px,7vh,72px)}
-h1{font-size:clamp(56px,11vw,138px);letter-spacing:-.015em}
-.lead{font-size:clamp(18px,2.1vw,23px);line-height:1.4;max-width:32em;margin:18px 0 26px;text-wrap:pretty}
-.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;padding:15px 24px;font:600 17px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{filter:brightness(1.07)}
-.facts{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.facts div{flex:1 1 220px;padding:26px 20px 26px 0}
-.facts b{display:block;font:400 30px/1.15 Oranienbaum,serif}
-.facts span{color:var(--mute);font-size:15px}
-.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:56px;padding-block:72px;align-items:start}
-h2{font-size:clamp(36px,5vw,58px)}
-.hint{color:var(--mute);margin:14px 0 22px;max-width:36em}
-.zone{display:flex;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line);cursor:pointer}
-.zone:last-child{border-bottom:1px solid var(--line)}
-.zone input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:8px;cursor:pointer}
-.zone input:checked{background:var(--accent) var(--tick) center/18px no-repeat;border-color:var(--accent)}
-.zone b{display:block;font:400 27px/1.15 Oranienbaum,serif}
-.zone small{color:var(--mute);font-size:15px}
-.req{position:sticky;top:20px;background:var(--card);border-radius:18px;padding:24px}
-.req h3{margin:0 0 16px;font-size:20px;font-weight:600}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label.f{font-size:14px;color:var(--mute);display:block}
-label.f input{width:100%;min-width:0;margin-top:5px;height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:500 16px "Golos Text",sans-serif;background:var(--bg);color:var(--ink)}
-.chat{background:#e6ddd2;border-radius:12px;padding:16px;margin:16px 0}
-.chat p{background:#d9fdd3;color:#111b21;border-radius:10px 2px 10px 10px;margin:0 0 0 24px;padding:10px 12px;font-size:15px;line-height:1.42;white-space:pre-line;overflow-wrap:anywhere}
-.req .btn{width:100%;text-align:center}
-.note{font-size:13px;color:var(--mute);margin:12px 0 0}
-.photos{background:var(--deep);color:var(--on-deep);padding-block:72px}
-.photos p{max-width:38em;margin:16px 0 30px}
-.slots{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}
-.slot{height:290px;border-radius:14px;border:1.5px dashed currentColor;display:flex;align-items:end;padding:18px;font-size:16px}
-.way{padding-block:72px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:end}
-.way p{margin:16px 0 0;font-size:20px}
-.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
-.bar{display:none}
-@media(max-width:820px){
- .plan{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
- .req{position:static;padding:20px;margin-inline:-6px}
- .slots{grid-template-columns:1fr 1fr}.slot{height:170px}.slot:first-child{grid-column:1/-1}
- .facts div{flex-basis:100%;padding:16px 0}.facts div+div{border-top:1px solid var(--line)}
- .photos,.way{padding-block:52px}
- .hero{min-height:min(720px,88svh)}
- .bar{display:block;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transition:transform .2s}
- .bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
- footer{padding-bottom:100px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
-</style>
-</head>
-<body>
-<div class="demo">Демо для Tobe Ecopark, не официальный сайт</div>
-<header class="hero"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="981" cy="392" r="66" fill="#fff6dd"/><polygon fill="#a9c3c6" points="-40,900 -40,456 112,603 235,500 364,638 460,452 613,596 785,521 972,590 1069,491 1202,635 1308,494 1451,599 1638,444 1700,900"/><polygon fill="#7fa39f" points="-40,900 -40,539 124,652 225,524 337,664 493,532 576,636 682,584 844,646 979,558 1074,688 1165,578 1248,675 1416,531 1499,653 1593,550 1700,900"/><polygon fill="#4d7a6c" points="-40,900 -40,647 85,738 169,661 306,699 424,651 532,731 655,645 768,730 869,628 1014,702 1106,652 1205,744 1302,620 1403,701 1496,615 1580,742 1677,640 1700,900"/><polygon fill="#2c5546" points="-40,900 -40,725 65,793 139,743 239,777 364,742 462,769 580,737 649,791 722,733 847,768 973,737 1098,793 1179,727 1286,768 1411,714 1525,771 1613,732 1700,900"/><path fill="#23443a" d="M510 733l16 33h-8l14 46h-44l14 -46h-8z"/><path fill="#23443a" d="M1356 731l16 34h-8l15 47h-45l15 -47h-8z"/><path fill="#23443a" d="M487 668l29 60h-14l26 84h-81l26 -84h-14z"/><path fill="#23443a" d="M379 735l15 32h-8l14 45h-43l14 -45h-8z"/><path fill="#23443a" d="M1149 667l29 61h-14l26 84h-81l26 -84h-14z"/><path fill="#23443a" d="M1528 709l21 43h-10l19 60h-58l19 -60h-10z"/><path fill="#23443a" d="M440 718l19 39h-9l17 55h-53l17 -55h-9z"/><path fill="#23443a" d="M1036 681l26 55h-13l24 76h-73l24 -76h-13z"/><path fill="#23443a" d="M325 676l27 57h-14l24 79h-76l24 -79h-14z"/><path fill="#23443a" d="M1561 732l16 34h-8l14 46h-45l14 -46h-8z"/><path fill="#23443a" d="M1081 742l14 29h-7l13 41h-39l13 -41h-7z"/><path fill="#23443a" d="M452 689l25 52h-12l22 71h-69l22 -71h-12z"/><path fill="#23443a" d="M267 732l16 34h-8l14 46h-45l14 -46h-8z"/><path fill="#23443a" d="M395 706l21 45h-11l19 61h-59l19 -61h-11z"/><path fill="#23443a" d="M405 687l25 52h-12l22 72h-70l22 -72h-12z"/><path fill="#23443a" d="M151 672l28 59h-14l25 81h-78l25 -81h-14z"/><path fill="#23443a" d="M389 675l27 58h-14l25 79h-77l25 -79h-14z"/><path fill="#23443a" d="M610 699l23 47h-11l20 66h-63l20 -66h-11z"/><path fill="#23443a" d="M1268 693l24 50h-12l21 69h-67l21 -69h-12z"/><path fill="#23443a" d="M1358 685l25 53h-13l23 74h-71l23 -74h-13z"/><path fill="#23443a" d="M1126 686l25 53h-13l23 73h-71l23 -73h-13z"/><path fill="#23443a" d="M409 670l28 60h-14l26 82h-80l26 -82h-14z"/><path fill="#23443a" d="M314 715l19 41h-10l17 56h-54l17 -56h-10z"/><path fill="#23443a" d="M20 724l18 37h-9l16 51h-49l16 -51h-9z"/><path fill="#23443a" d="M235 690l24 51h-12l22 71h-68l22 -71h-12z"/><path fill="#23443a" d="M1532 669l29 60h-14l26 83h-80l26 -83h-14z"/><path fill="#23443a" d="M0 806Q420 770 800 792T1600 780V900H0z"/><g transform="translate(700 806) scale(0.78)"><path fill="#8a5a3c" d="M0-190L115 0H-115z"/><path fill="#ffd98a" d="M0-140L72-14H-72z"/><path stroke="#8a5a3c" stroke-width="7" d="M0-140V-14M-46-60H46"/></g><g transform="translate(880 812) scale(1.05)"><path fill="#8a5a3c" d="M0-190L115 0H-115z"/><path fill="#ffd98a" d="M0-140L72-14H-72z"/><path stroke="#8a5a3c" stroke-width="7" d="M0-140V-14M-46-60H46"/></g></svg>
- <div class="wrap"><h1>Tobe Ecopark</h1><p class="lead">Домики, топчаны и баня в 7 минутах от Алматы</p><a class="btn" href="#plan">Собрать свой отдых</a></div>
-</header>
-<main>
-<div class="wrap facts"><div><b>4,9 из 5</b><span>рейтинг в 2ГИС, отзывов: 229</span></div><div><b>от 50 000 ₸</b><span>цена из карточки 2ГИС</span></div><div><b>10:00–23:00 ежедневно</b><span>Алматы, ПК Горный Гигант, 220/6</span></div></div>
-<section class="wrap plan" id="plan">
- <div><h2>Что вам забронировать?</h2><p class="hint">Отметьте всё, что нужно. Заявка соберётся сама.</p><div id="zones"><label class="zone"><input type="checkbox" value="Домики" checked><span><b>Домики</b><small>Можно с животными</small></span></label><label class="zone"><input type="checkbox" value="Баня и сауна" checked><span><b>Баня и сауна</b><small>После прогулки</small></span></label><label class="zone"><input type="checkbox" value="Беседки и топчаны"><span><b>Беседки и топчаны</b><small>Отдых на свежем воздухе</small></span></label><label class="zone"><input type="checkbox" value="Мангал"><span><b>Мангал</b><small>Аренда на месте</small></span></label><label class="zone"><input type="checkbox" value="Площадка для мероприятий"><span><b>Площадка для мероприятий</b><small>Праздник или корпоратив</small></span></label><label class="zone"><input type="checkbox" value="Детская площадка"><span><b>Детская площадка</b><small>Для маленьких гостей</small></span></label></div></div>
- <form class="req" id="req">
-  <h3>Ваша заявка</h3>
-  <div class="row"><label class="f">Дата<input type="date" id="date"></label><label class="f">Гостей<input type="number" id="guests" min="1" max="2000" value="4" inputmode="numeric"></label></div>
-  <div class="chat"><p id="msg" aria-live="polite"></p></div>
-  <a class="btn" id="send" href="#" target="_blank" rel="noopener">Открыть заявку в WhatsApp</a>
-  <p class="note">Заявка откроется в WhatsApp базы с пометкой «Тест». Она уйдёт, только если нажать «Отправить».</p>
- </form>
-</section>
-<section class="photos"><div class="wrap"><h2>Здесь будут ваши фото</h2><p>В готовой версии на этом месте и на первом экране стоят настоящие фотографии базы.</p><div class="slots"><div class="slot">Домики</div><div class="slot">Баня и сауна</div><div class="slot">Беседки и топчаны</div></div></div></section>
-<section class="wrap way"><div><h2>Как добраться</h2><p>Алматы, ПК Горный Гигант, 220/6</p></div><div class="links"><a class="btn" href="https://2gis.kz/almaty/firm/70000001066983398" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a href="https://instagram.com/tobe.ecopark" target="_blank" rel="noopener">Instagram</a></div></section>
-</main>
-<footer><div class="wrap">Демо подготовил Батрахан. Сведения взяты из открытых карточек 2ГИС и Instagram 15 декабря 2026 года, перед запуском их нужно сверить с базой.</div></footer>
-<div class="bar" id="bar"><a class="btn" href="#req">Перейти к заявке</a></div>
-<script>
-const WA="77007111205",TEL="",NAME="Tobe Ecopark";
-const $=id=>document.getElementById(id),d=$('date');
-const iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-const now=new Date();d.min=iso(now);const sat=new Date(now);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7||7));d.value=iso(sat);
-function upd(){
- const z=[...document.querySelectorAll('#zones input:checked')].map(i=>i.value);
- const day=d.value?new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'}):'дату уточню';
- const t=`Здравствуйте! Хочу забронировать отдых в ${NAME}.\n\nЧто нужно: ${z.length?z.map(x=>x.replace(/^[А-ЯЁ](?=[а-яё])/,c=>c.toLowerCase())).join(', '):'подскажите варианты'}\nКогда: ${day}\nГостей: ${$('guests').value||'уточню'}\n\nЕсть ли места и сколько это будет стоить?`;
- $('msg').textContent=t;
- $('send').href=WA?`https://wa.me/${WA}?text=${encodeURIComponent('[Тест с демо-сайта] '+t)}`:`tel:+${TEL}`;
-}
-document.addEventListener('input',upd);$('req').addEventListener('submit',e=>e.preventDefault());upd();
-new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('req'));
-</script>
-</body>
-</html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Tobe Ecopark. Чёрные домики в зелени, 7 минут от Алматы</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../obshee/base.css">
+<style>.sec{padding-block:clamp(72px,9vw,124px)}.sp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,88px);align-items:center}.lead{font-size:20px;max-width:29em;margin-top:18px}
+.rows{margin:28px 0 0}.rows div{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-top:1px solid var(--cl);font-size:20px}.rows dd{margin:0;font-weight:600;white-space:nowrap}.mut{font-size:16px;margin-top:16px;opacity:.82}
+.way .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-block:60px}.way p{margin-top:10px;font-size:19px}
+.hero{position:relative;overflow:hidden}.hero .top{position:relative;z-index:2}
+@media(max-width:860px){.sp{grid-template-columns:minmax(0,1fr)}.hero .btn{display:none}.rows div{font-size:18px}.lead{font-size:19px}}
+
+:root{--bg:#fbfdf6;--ink:#15191a;--acc:#b4e33d;--on:#15191a;--r:0px;--disp:Jost;--body:Jost;--cl:#a8b39a;--con:#15191a;--cink:#fff}
+body{font-size:19px}h1,h2,h3,.num{font-weight:700;letter-spacing:-.035em;line-height:.98}h2{font-size:clamp(40px,5.6vw,78px)}
+.roof{clip-path:polygon(0 24%,50% 0,100% 24%,100% 100%,0 100%)}
+.hero{background:#15191a;color:#fff}.hero .w{display:grid;grid-template-columns:6fr 5fr;gap:0 50px;min-height:min(860px,calc(100svh - 34px));grid-template-rows:auto 1fr;padding-top:24px}.hero .top{grid-column:1/-1}.hero .t{align-self:center;padding-block:40px}h1{font-size:clamp(84px,17vw,250px);line-height:.78}h1 span{display:block;font-size:.36em;letter-spacing:-.02em;color:#b4e33d;margin-top:.34em}.hero p{font-size:22px;max-width:21em;margin:34px 0 28px}.hero .roof{align-self:end;height:min(740px,82vh)}.hero .roof img{height:100%}
+.gr{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 22px;margin-top:20px;align-items:end}.gr .roof{height:560px}.gr .roof img{height:100%}.gr figcaption{padding:16px 0 0;font-size:18px}.gr b{display:block;font-size:27px;letter-spacing:-.02em}
+.stair{background:#15191a;color:#fff}.stair .sp{gap:0;grid-template-columns:5fr 7fr}.stair img{height:760px}.stair .t{padding:60px clamp(24px,7vw,100px)}
+.ev{position:relative}.ev img{height:720px;object-position:50% 70%}.ev .c{position:absolute;right:0;bottom:0;background:#b4e33d;padding:40px 44px;max-width:560px}.ev h2{font-size:clamp(36px,4vw,56px)}
+.book{background:#e3efcb}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;min-height:0}.hero .t{padding:34px 0 28px}.hero p{font-size:20px;margin:24px 0 0}h1{font-size:27vw}.hero .roof{height:104vw}.gr{grid-template-columns:1fr;gap:34px}.gr .roof{height:104vw}.stair img{height:110vw}.stair .t{padding:48px 20px 60px}.stair .sp{width:100%;grid-template-columns:minmax(0,1fr)}.ev img{height:120vw}.ev .c{position:static;max-width:none;padding:34px 20px 40px}}
+</style></head><body>
+<div class="demo">Пробная версия, не официальный сайт Tobe Ecopark</div>
+<header class="hero"><div class="w"><nav class="top" aria-label="Разделы"><a href="#domiki">Домики</a><a href="#banya">Баня</a><a href="#prazdnik">Праздник</a><a href="#bron">Бронь</a></nav><div class="t"><h1>Töbe<span>ecopark</span></h1><p>Чёрные домики на зелёном склоне. 7 минут от Алматы, и города уже не видно.</p><a class="btn" href="#bron">Выбрать домик</a></div><div class="roof"><img src="img/dom.webp" alt="Чёрный домик с высоким окном среди сосен" style="object-position:50% 40%"></div></div></header>
+<main><section class="sec w" id="domiki"><h2>Под каждой крышей своё</h2><div class="gr"><figure><div class="roof"><img src="img/spalnya.webp" alt="Спальня в мансарде" style="object-position:78% 50%" loading="lazy"></div><figcaption><b>Домик</b>Со своей мини-террасой. С питомцем можно</figcaption></figure><figure id="banya"><div class="roof"><img src="img/bochka.webp" alt="Баня-бочка" style="object-position:55% 60%" loading="lazy"></div><figcaption><b>Баня-бочка</b>И купель после пара</figcaption></figure><figure><div class="roof"><img src="img/kacheli.webp" alt="Подвесные кресла у кострища" style="object-position:60% 70%" loading="lazy"></div><figcaption><b>Двор</b>Качели, очаг, мангал и топчаны</figcaption></figure></div></section>
+<section class="stair"><div class="sp w" style="width:100%"><img src="img/lestnica.webp" alt="Деревянная лестница вниз под гирляндой" loading="lazy"><div class="t"><h2>Вниз по лестнице, в лес</h2><p class="lead">За домиками начинается тропа с гирляндой. Здесь тихо и летом прохладно.</p></div></div></section>
+<section class="ev" id="prazdnik"><img src="img/gazon.webp" alt="Большой газон с гирляндами и сценой" loading="lazy"><div class="c"><h2>Газон, сцена, свет</h2><p class="lead">Площадка под день рождения, корпоратив или свадьбу. Детям тоже есть где играть.</p></div></section>
+<section class="sec w sp"><div><h2>Домик от 50 000 ₸</h2><p class="lead">Цена из карточки 2ГИС. На выходные и праздники её подтвердит администратор.</p></div><img src="img/zima.webp" alt="Домики и сосны в снегу" style="height:520px;object-position:50% 45%" loading="lazy"></section>
+<section class="book sec" id="bron"><form class="w bg" id="form"><div><h2>Бронируем?</h2><fieldset><legend>Зачем едете</legend><div class="ch"><label><input type="radio" name="dom" value="домик" data-p="50000" checked><span>Ночь в домике</span></label><label><input type="radio" name="dom" value="беседку" data-p="0"><span>Беседка на день</span></label><label><input type="radio" name="dom" value="площадку для праздника" data-p="0"><span>Праздник на газоне</span></label></div></fieldset><div class="d"><label class="f">Заезд<input type="date" id="a"></label><label class="f" id="lb">Выезд<input type="date" id="b"></label><label class="f">Гостей<input type="number" id="g" min="1" max="60" value="4" inputmode="numeric"></label></div><fieldset><legend>Добавить</legend><div class="ch"><label><input type="checkbox" name="x" value="баня" data-p="0" checked><span>Баня</span></label><label><input type="checkbox" name="x" value="мангал" data-p="0"><span>Мангал</span></label><label><input type="checkbox" name="x" value="едем с питомцем" data-p="0"><span>Едем с питомцем</span></label></div></fieldset></div><div class="sum"><div id="nights"></div><div class="num" id="total"></div><small id="inc"></small><div class="msg" id="msg"></div><button class="btn" type="submit">Отправить в WhatsApp</button><p class="ok" id="ok" role="status"></p></div></form></section>
+<section class="way"><div class="w"><div><h2>Горный Гигант, 220/6</h2><p>Каждый день с 10:00 до 23:00. Ищите тёмные ворота.</p></div><a class="btn" href="https://2gis.kz/almaty/firm/70000001066983398" target="_blank" rel="noopener">Маршрут в 2ГИС</a></div></section></main>
+<footer><div class="w">Пробную версию сделал Батрахан. Фото, цены и описание взяты из карточки 2ГИС и профиля Instagram в декабре 2026 года.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#bron">Выбрать даты</a></div>
+<script>const dob=(c,w='Добавьте')=>c.x.length?`\n${w}: `+c.x.map(i=>i.value).join(', ')+'.':'',ex=c=>c.x.reduce((s,i)=>s+ +i.dataset.p,0),un=c=>c.x.filter(i=>i.dataset.p=='0').map(i=>i.value);window.BRON=c=>{const nt=+c.dom.dataset.p>0,u=un(c);$('lb').hidden=!nt;return{line:nt?`${day(c.a)} – ${day(c.b)}, ${pl(c.n,'ночь','ночи','ночей')}`:day(c.a),total:nt?'от '+tg(c.n*50000):'Цену назовут',note:nt?'За один домик.'+(u.length?' Цену за остальное назовёт администратор.':''):'Зависит от даты и числа гостей.',
+msg:`Здравствуйте! Хотим забронировать ${c.dom.value}.\n${nt?`Заезд ${day(c.a)}, выезд ${day(c.b)}`:'Дата: '+day(c.a)}.\nГостей: ${Math.max(1,c.num('g'))}.${dob(c,'Ещё')}\nСвободно?`}};</script><script src="../obshee/bron.js"></script></body></html>

@@ -1,112 +1,38 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Almaty Hills — демо сайта</title>
-<meta name="description" content="Демо-версия сайта: Домики в горах с баней, рестораном и конными прогулками">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oranienbaum&display=swap" rel="stylesheet">
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Almaty Hills. Домики на холме у гор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../obshee/base.css">
 <style>
-:root{ --bg:#f3f2f6;--ink:#1d1f33;--mute:#62647a;--line:#d6d6e0;--card:#e5e5ee;--accent:#f0a63a;--on-accent:#1d1f33;--deep:#1b2140;--on-deep:#eceefa;--sky:linear-gradient(#141a38,#3c3f70 60%,#a8698a);--on-sky:#f6f3ff;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9.5l4 4 8-9' fill='none' stroke='%231d1f33' stroke-width='2.6'/%3E%3C/svg%3E") }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif}
-h1,h2{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.demo{background:#17201d;color:#e8ece9;font-size:13px;padding:8px 20px;text-align:center}
-.hero{position:relative;min-height:min(820px,94svh);background:var(--sky);color:var(--on-sky);overflow:hidden}
-.hero svg{position:absolute;inset:auto 0 0;width:100%;height:100%;display:block}
-.hero .wrap{position:relative;padding-top:clamp(36px,7vh,72px)}
-h1{font-size:clamp(56px,11vw,138px);letter-spacing:-.015em}
-.lead{font-size:clamp(18px,2.1vw,23px);line-height:1.4;max-width:32em;margin:18px 0 26px;text-wrap:pretty}
-.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;padding:15px 24px;font:600 17px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{filter:brightness(1.07)}
-.facts{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.facts div{flex:1 1 220px;padding:26px 20px 26px 0}
-.facts b{display:block;font:400 30px/1.15 Oranienbaum,serif}
-.facts span{color:var(--mute);font-size:15px}
-.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:56px;padding-block:72px;align-items:start}
-h2{font-size:clamp(36px,5vw,58px)}
-.hint{color:var(--mute);margin:14px 0 22px;max-width:36em}
-.zone{display:flex;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line);cursor:pointer}
-.zone:last-child{border-bottom:1px solid var(--line)}
-.zone input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:8px;cursor:pointer}
-.zone input:checked{background:var(--accent) var(--tick) center/18px no-repeat;border-color:var(--accent)}
-.zone b{display:block;font:400 27px/1.15 Oranienbaum,serif}
-.zone small{color:var(--mute);font-size:15px}
-.req{position:sticky;top:20px;background:var(--card);border-radius:18px;padding:24px}
-.req h3{margin:0 0 16px;font-size:20px;font-weight:600}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label.f{font-size:14px;color:var(--mute);display:block}
-label.f input{width:100%;min-width:0;margin-top:5px;height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:500 16px "Golos Text",sans-serif;background:var(--bg);color:var(--ink)}
-.chat{background:#e6ddd2;border-radius:12px;padding:16px;margin:16px 0}
-.chat p{background:#d9fdd3;color:#111b21;border-radius:10px 2px 10px 10px;margin:0 0 0 24px;padding:10px 12px;font-size:15px;line-height:1.42;white-space:pre-line;overflow-wrap:anywhere}
-.req .btn{width:100%;text-align:center}
-.note{font-size:13px;color:var(--mute);margin:12px 0 0}
-.photos{background:var(--deep);color:var(--on-deep);padding-block:72px}
-.photos p{max-width:38em;margin:16px 0 30px}
-.slots{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}
-.slot{height:290px;border-radius:14px;border:1.5px dashed currentColor;display:flex;align-items:end;padding:18px;font-size:16px}
-.way{padding-block:72px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:end}
-.way p{margin:16px 0 0;font-size:20px}
-.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
-.bar{display:none}
-@media(max-width:820px){
- .plan{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
- .req{position:static;padding:20px;margin-inline:-6px}
- .slots{grid-template-columns:1fr 1fr}.slot{height:170px}.slot:first-child{grid-column:1/-1}
- .facts div{flex-basis:100%;padding:16px 0}.facts div+div{border-top:1px solid var(--line)}
- .photos,.way{padding-block:52px}
- .hero{min-height:min(720px,88svh)}
- .bar{display:block;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transition:transform .2s}
- .bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
- footer{padding-bottom:100px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
-</style>
-</head>
-<body>
-<div class="demo">Демо для Almaty Hills, не официальный сайт</div>
-<header class="hero"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="1129" cy="353" r="2.6" fill="#fff" opacity=".7"/><circle cx="1379" cy="192" r="2.6" fill="#fff" opacity=".7"/><circle cx="1510" cy="198" r="1.5" fill="#fff" opacity=".7"/><circle cx="1290" cy="226" r="2" fill="#fff" opacity=".7"/><circle cx="1435" cy="417" r="1.5" fill="#fff" opacity=".7"/><circle cx="1355" cy="209" r="1.5" fill="#fff" opacity=".7"/><circle cx="1484" cy="106" r="2.6" fill="#fff" opacity=".7"/><circle cx="1391" cy="160" r="2" fill="#fff" opacity=".7"/><circle cx="1135" cy="387" r="2.6" fill="#fff" opacity=".7"/><circle cx="1172" cy="163" r="2.6" fill="#fff" opacity=".7"/><circle cx="1090" cy="239" r="1.5" fill="#fff" opacity=".7"/><circle cx="1292" cy="250" r="2" fill="#fff" opacity=".7"/><circle cx="1310" cy="304" r="2" fill="#fff" opacity=".7"/><circle cx="1459" cy="88" r="1.5" fill="#fff" opacity=".7"/><circle cx="1358" cy="222" r="2.6" fill="#fff" opacity=".7"/><circle cx="1506" cy="94" r="1.5" fill="#fff" opacity=".7"/><circle cx="1428" cy="405" r="2.6" fill="#fff" opacity=".7"/><circle cx="1523" cy="185" r="1.5" fill="#fff" opacity=".7"/><circle cx="1039" cy="282" r="2" fill="#fff" opacity=".7"/><circle cx="1093" cy="158" r="2.6" fill="#fff" opacity=".7"/><circle cx="1338" cy="132" r="2" fill="#fff" opacity=".7"/><circle cx="1014" cy="28" r="2.6" fill="#fff" opacity=".7"/><circle cx="1304" cy="373" r="1.5" fill="#fff" opacity=".7"/><circle cx="1596" cy="376" r="2.6" fill="#fff" opacity=".7"/><circle cx="1375" cy="359" r="2.6" fill="#fff" opacity=".7"/><circle cx="1362" cy="33" r="2.6" fill="#fff" opacity=".7"/><circle cx="1118" cy="109" r="2" fill="#fff" opacity=".7"/><circle cx="1150" cy="356" r="1.5" fill="#fff" opacity=".7"/><circle cx="1555" cy="248" r="2" fill="#fff" opacity=".7"/><circle cx="1143" cy="148" r="1.5" fill="#fff" opacity=".7"/><circle cx="1019" cy="140" r="1.5" fill="#fff" opacity=".7"/><circle cx="1362" cy="173" r="2.6" fill="#fff" opacity=".7"/><circle cx="1302" cy="195" r="2" fill="#fff" opacity=".7"/><circle cx="1534" cy="419" r="1.5" fill="#fff" opacity=".7"/><circle cx="1017" cy="369" r="2.6" fill="#fff" opacity=".7"/><circle cx="1059" cy="39" r="1.5" fill="#fff" opacity=".7"/><circle cx="1425" cy="178" r="2.6" fill="#fff" opacity=".7"/><circle cx="1526" cy="299" r="2.6" fill="#fff" opacity=".7"/><circle cx="1209" cy="140" r="1.5" fill="#fff" opacity=".7"/><circle cx="1074" cy="282" r="2" fill="#fff" opacity=".7"/><circle cx="966" cy="413" r="46" fill="#f7edd0"/><polygon fill="#5d5688" points="-40,900 -40,428 129,605 247,439 421,595 572,453 718,572 872,486 1023,590 1197,486 1340,630 1440,456 1581,629 1694,474 1700,900"/><polygon fill="#423f70" points="-40,900 -40,569 54,648 217,520 335,663 498,593 640,685 793,553 906,632 1072,590 1215,653 1356,520 1482,649 1589,577 1700,900"/><polygon fill="#2b2e58" points="-40,900 -40,658 85,739 223,643 337,711 425,645 555,703 674,618 764,721 868,645 1015,740 1118,613 1193,712 1276,628 1389,699 1474,624 1602,738 1700,900"/><polygon fill="#1b2140" points="-40,900 -40,712 77,780 199,710 284,782 406,729 478,792 603,727 674,789 783,724 900,780 987,722 1055,795 1171,707 1262,770 1387,747 1513,793 1581,721 1664,769 1700,900"/><path fill="#12172f" d="M1121 700l22 47h-11l20 65h-63l20 -65h-11z"/><path fill="#12172f" d="M1257 688l25 52h-12l22 72h-69l22 -72h-12z"/><path fill="#12172f" d="M480 728l17 35h-8l15 49h-47l15 -49h-8z"/><path fill="#12172f" d="M1055 681l26 55h-13l24 76h-73l24 -76h-13z"/><path fill="#12172f" d="M567 740l14 30h-7l13 42h-40l13 -42h-7z"/><path fill="#12172f" d="M1027 685l25 53h-13l23 74h-71l23 -74h-13z"/><path fill="#12172f" d="M560 694l24 50h-12l21 68h-66l21 -68h-12z"/><path fill="#12172f" d="M609 723l18 37h-9l16 52h-50l16 -52h-9z"/><path fill="#12172f" d="M156 677l27 57h-14l24 78h-76l24 -78h-14z"/><path fill="#12172f" d="M197 739l15 31h-7l13 42h-41l13 -42h-7z"/><path fill="#12172f" d="M1023 673l28 58h-14l25 81h-78l25 -81h-14z"/><path fill="#12172f" d="M589 694l24 50h-12l21 68h-66l21 -68h-12z"/><path fill="#12172f" d="M1360 693l24 50h-12l21 69h-67l21 -69h-12z"/><path fill="#12172f" d="M340 709l21 43h-10l19 60h-58l19 -60h-10z"/><path fill="#12172f" d="M495 691l24 51h-12l22 70h-68l22 -70h-12z"/><path fill="#12172f" d="M524 740l14 30h-7l13 42h-40l13 -42h-7z"/><path fill="#12172f" d="M1393 722l18 38h-9l16 52h-50l16 -52h-9z"/><path fill="#12172f" d="M317 704l22 45h-11l19 63h-60l19 -63h-11z"/><path fill="#12172f" d="M1114 727l17 36h-8l15 49h-48l15 -49h-8z"/><path fill="#12172f" d="M1503 742l14 29h-7l13 41h-39l13 -41h-7z"/><path fill="#12172f" d="M1508 717l19 40h-10l17 55h-53l17 -55h-10z"/><path fill="#12172f" d="M1428 717l19 40h-10l17 55h-53l17 -55h-10z"/><path fill="#12172f" d="M339 673l28 58h-14l25 81h-78l25 -81h-14z"/><path fill="#12172f" d="M1052 694l24 50h-12l21 68h-66l21 -68h-12z"/><path fill="#12172f" d="M1281 729l17 35h-8l15 48h-46l15 -48h-8z"/><path fill="#12172f" d="M1065 727l17 36h-8l15 49h-48l15 -49h-8z"/><path fill="#12172f" d="M0 806Q420 770 800 792T1600 780V900H0z"/><g transform="translate(700 806) scale(0.78)"><path fill="#0d1126" d="M0-190L115 0H-115z"/><path fill="#ffc766" d="M0-140L72-14H-72z"/><path stroke="#0d1126" stroke-width="7" d="M0-140V-14M-46-60H46"/></g><g transform="translate(880 812) scale(1.05)"><path fill="#0d1126" d="M0-190L115 0H-115z"/><path fill="#ffc766" d="M0-140L72-14H-72z"/><path stroke="#0d1126" stroke-width="7" d="M0-140V-14M-46-60H46"/></g></svg>
- <div class="wrap"><h1>Almaty Hills</h1><p class="lead">Домики в горах с баней, рестораном и конными прогулками</p><a class="btn" href="#plan">Собрать свой отдых</a></div>
-</header>
-<main>
-<div class="wrap facts"><div><b>5 из 5</b><span>рейтинг в 2ГИС, отзывов: 152</span></div><div><b>от 50 000 ₸</b><span>цена из карточки 2ГИС</span></div><div><b>Круглосуточно</b><span>Алматы, мкр Галамат, 1288/5</span></div></div>
-<section class="wrap plan" id="plan">
- <div><h2>Что вам забронировать?</h2><p class="hint">Отметьте всё, что нужно. Заявка соберётся сама.</p><div id="zones"><label class="zone"><input type="checkbox" value="Домик в горах" checked><span><b>Домик в горах</b><small>С завтраком</small></span></label><label class="zone"><input type="checkbox" value="Баня" checked><span><b>Баня</b><small>До 6 человек, есть купель</small></span></label><label class="zone"><input type="checkbox" value="Банный чан"><span><b>Банный чан</b><small>На свежем воздухе</small></span></label><label class="zone"><input type="checkbox" value="Ресторан"><span><b>Ресторан</b><small>Свой, рядом с домиками</small></span></label><label class="zone"><input type="checkbox" value="Конная прогулка"><span><b>Конная прогулка</b><small>По окрестностям</small></span></label><label class="zone"><input type="checkbox" value="Тюбинг"><span><b>Тюбинг</b><small>Когда лежит снег</small></span></label></div></div>
- <form class="req" id="req">
-  <h3>Ваша заявка</h3>
-  <div class="row"><label class="f">Дата<input type="date" id="date"></label><label class="f">Гостей<input type="number" id="guests" min="1" max="2000" value="4" inputmode="numeric"></label></div>
-  <div class="chat"><p id="msg" aria-live="polite"></p></div>
-  <a class="btn" id="send" href="#" target="_blank" rel="noopener">Открыть заявку в WhatsApp</a>
-  <p class="note">Заявка откроется в WhatsApp базы с пометкой «Тест». Она уйдёт, только если нажать «Отправить».</p>
- </form>
-</section>
-<section class="photos"><div class="wrap"><h2>Здесь будут ваши фото</h2><p>В готовой версии на этом месте и на первом экране стоят настоящие фотографии базы.</p><div class="slots"><div class="slot">Домик в горах</div><div class="slot">Баня</div><div class="slot">Банный чан</div></div></div></section>
-<section class="wrap way"><div><h2>Как добраться</h2><p>Алматы, мкр Галамат, 1288/5</p></div><div class="links"><a class="btn" href="https://2gis.kz/almaty/firm/70000001101396508" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a href="https://instagram.com/almaty_hills_glamping" target="_blank" rel="noopener">Instagram</a></div></section>
-</main>
-<footer><div class="wrap">Демо подготовил Батрахан. Сведения взяты из открытых карточек 2ГИС и Instagram 15 декабря 2026 года, перед запуском их нужно сверить с базой.</div></footer>
-<div class="bar" id="bar"><a class="btn" href="#req">Перейти к заявке</a></div>
-<script>
-const WA="77071805959",TEL="",NAME="Almaty Hills";
-const $=id=>document.getElementById(id),d=$('date');
-const iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-const now=new Date();d.min=iso(now);const sat=new Date(now);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7||7));d.value=iso(sat);
-function upd(){
- const z=[...document.querySelectorAll('#zones input:checked')].map(i=>i.value);
- const day=d.value?new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'}):'дату уточню';
- const t=`Здравствуйте! Хочу забронировать отдых в ${NAME}.\n\nЧто нужно: ${z.length?z.map(x=>x.replace(/^[А-ЯЁ](?=[а-яё])/,c=>c.toLowerCase())).join(', '):'подскажите варианты'}\nКогда: ${day}\nГостей: ${$('guests').value||'уточню'}\n\nЕсть ли места и сколько это будет стоить?`;
- $('msg').textContent=t;
- $('send').href=WA?`https://wa.me/${WA}?text=${encodeURIComponent('[Тест с демо-сайта] '+t)}`:`tel:+${TEL}`;
-}
-document.addEventListener('input',upd);$('req').addEventListener('submit',e=>e.preventDefault());upd();
-new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('req'));
-</script>
-</body>
-</html>
+:root{--bg:#fbfaf5;--ink:#1c3140;--acc:#12677f;--on:#fff;--r:10px;--disp:Bitter;--body:"Golos Text";--cl:#9fb4b8;--con:#12677f;--cink:#fff}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.02}h2{font-size:clamp(38px,5vw,68px)}
+.hero{position:relative;height:min(860px,calc(100svh - 34px));min-height:600px;overflow:hidden;background:#b9d0e2}.hero>img{position:absolute;inset:0;height:100%;object-position:50% 0}
+.hero .w{position:relative;padding-top:24px}h1{font-size:clamp(60px,12vw,176px);line-height:.9;margin-top:clamp(20px,4vh,44px);color:#17303f}
+.card{position:absolute;right:max(24px,calc(50% - 600px));bottom:40px;background:var(--bg);border-radius:14px;padding:26px 28px;width:min(410px,100% - 48px)}.card p{font-size:19px;margin-bottom:20px}
+.mor{padding-block:clamp(72px,10vw,140px);display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,6vw,90px);align-items:center}.mor img{height:700px;border-radius:14px}.mor p{font-size:20px;margin-top:22px;max-width:26em}
+.dom{background:#dfeaea;padding-block:clamp(72px,9vw,120px)}.dom .hh{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}.dom .hh p{font-size:19px;max-width:22em}
+.roll{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 max(24px,calc(50% - 600px)) 18px;scrollbar-color:#12677f transparent}.roll figure{flex:none;scroll-snap-align:center}.roll img{height:min(540px,62vh);width:auto;border-radius:14px}.roll figcaption{margin-top:10px;font-size:16px;color:#4a616b}
+.act{padding-block:clamp(72px,10vw,140px)}.act .g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px 22px;margin-top:44px}.act .g img{height:430px;border-radius:14px}.act h3{font-size:27px;margin:18px 0 6px}.act .g>div:nth-child(2){margin-top:64px}
+.hor{background:#f6b73c;color:#2b2410;padding-block:56px}.hor .w{display:flex;flex-wrap:wrap;gap:14px 60px;justify-content:space-between;align-items:center}.hor p{font-size:19px;max-width:26em}
+.pr{padding-block:clamp(72px,9vw,120px)}.pr dl{margin:34px 0 0}.pr dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:24px 0;border-top:2px solid var(--ink);font:800 clamp(25px,3vw,38px)/1.1 Bitter,serif}.pr dd{margin:0}.pr p{color:#4a616b}
+.book{background:#dfeaea;padding-block:clamp(72px,9vw,120px)}
+.way{position:relative;color:#fff;background:#3a4047}.way img{height:640px}.way .w{position:absolute;inset:auto 0 44px;display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:end}.way:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(16,24,30,.8))}.way .w{z-index:1}.way p{margin-top:10px;font-size:19px}
+@media(max-width:860px){.hero>img{object-position:72% 0}.hero{height:calc(100svh - 34px)}h1{font-size:23vw}.card{left:20px;right:20px;width:auto;bottom:100px;padding:20px}.card p{margin:0;font-size:18px}.card .btn{display:none}
+.mor,.act .g{grid-template-columns:minmax(0,1fr)}.mor img{height:118vw}.act .g img{height:88vw}.act .g>div:nth-child(2){margin-top:0}.roll{padding-inline:20px}.roll img{height:260px}.way img{height:130vw;object-position:55% 50%}}
+</style></head><body>
+<div class="demo">Пробная версия, не официальный сайт Almaty Hills</div>
+<header class="hero"><img src="img/holmy.webp" alt="Зелёный холм и снежные вершины на рассвете"><div class="w"><nav class="top" aria-label="Разделы"><a href="#domiki">Домики</a><a href="#dela">Чем заняться</a><a href="#ceny">Цены</a><a href="#bron">Бронь</a></nav><h1>Almaty Hills</h1></div>
+<div class="card"><p>Светлые домики с видом на горы. Утром завтрак, днём лошади, вечером баня.</p><a class="btn" href="#bron">Выбрать даты</a></div></header>
+<main><section class="mor w"><img src="img/zavtrak.webp" alt="Завтрак на террасе: яичница, овощи, тосты и кот под столом" loading="lazy"><div><h2>Здесь просыпаются ради завтрака</h2><p>Горячая яичница, тосты и кофе на деревянной террасе. Гости хвалят завтраки в отзывах. Судя по фото, кот тоже.</p></div></section>
+<section class="dom" id="domiki"><div class="w hh"><h2>Дом, где светло</h2><p>Кухня, гостиная, отдельная спальня и большие окна на холмы.</p></div><div class="roll" tabindex="0" aria-label="Фотографии домиков, листаются вбок">
+<figure><img src="img/kuhnya.webp" alt="Кухня с окнами на горы" loading="lazy"><figcaption>Кухня с видом на горы</figcaption></figure><figure><img src="img/gostinaya.webp" alt="Гостиная с синим диваном" loading="lazy"><figcaption>Гостиная</figcaption></figure><figure><img src="img/spalnya.webp" alt="Спальня с синими шторами" loading="lazy"><figcaption>Спальня</figcaption></figure><figure><img src="img/stol.webp" alt="Обеденный стол у окна" loading="lazy"><figcaption>Стол у окна</figcaption></figure></div></section>
+<section class="act w" id="dela"><h2>Выходить из дома тоже стоит</h2><div class="g"><div><img src="img/kofe.webp" alt="Деревянная кофейня с верандой" style="object-position:30% 40%" loading="lazy"><h3>Кофейня</h3><p>Сруб с верандой, утром здесь завтракают</p></div><div><img src="img/terrasa.webp" alt="Терраса ресторана с видом на долину" loading="lazy"><h3>Ресторан</h3><p>Обед или ужин с видом на долину</p></div><div><img src="img/sneg.webp" alt="Снежный склон и тюбинги" style="object-position:50% 70%" loading="lazy"><h3>Тюбинг</h3><p>Когда ляжет снег</p></div></div></section>
+<section class="hor"><div class="w"><h2>А ещё тут лошади</h2><p>Конная прогулка по окрестностям. Добавьте её к брони, время подберут.</p></div></section>
+<section class="pr w" id="ceny"><h2>Сколько стоит</h2><dl><div><dt>Домик на сутки</dt><dd>от 50 000 ₸</dd></div><div><dt>Баня, до 6 человек</dt><dd>от 30 000 ₸</dd></div></dl><p>Цена зависит от домика и даты. Рейтинг 5,0 в 2ГИС по 383 оценкам.</p></section>
+<section class="book" id="bron"><form class="w bg" id="form"><div><h2>Когда приедете?</h2><div class="d"><label class="f">Заезд<input type="date" id="a"></label><label class="f">Выезд<input type="date" id="b"></label><label class="f">Гостей<input type="number" id="g" min="1" max="60" value="4" inputmode="numeric"></label></div><fieldset><legend>Что добавить</legend><div class="ch"><label><input type="checkbox" name="x" value="баня" data-p="30000"><span>Баня</span></label><label><input type="checkbox" name="x" value="чан" data-p="0"><span>Чан</span></label><label><input type="checkbox" name="x" value="конная прогулка" data-p="0" checked><span>Конная прогулка</span></label><label><input type="checkbox" name="x" value="тюбинг" data-p="0"><span>Тюбинг</span></label></div></fieldset></div><div class="sum"><div id="nights"></div><div class="num" id="total"></div><small id="inc"></small><div class="msg" id="msg"></div><button class="btn" type="submit">Отправить в WhatsApp</button><p class="ok" id="ok" role="status"></p></div></form></section>
+<section class="way"><img src="img/pik.webp" alt="Снежный пик над горами" loading="lazy"><div class="w"><div><h2>Город рядом, горы ближе</h2><p>Алматы, мкр Галамат, 1288/5. Круглосуточно.</p></div><a class="btn" href="https://2gis.kz/almaty/firm/70000001101396508" target="_blank" rel="noopener">Маршрут в 2ГИС</a></div></section></main>
+<footer><div class="w">Пробную версию сделал Батрахан. Фото и цены взяты из карточки 2ГИС в декабре 2026 года.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#bron">Выбрать даты</a></div>
+<script>window.BRON=c=>{const ex=c.x.reduce((s,i)=>s+ +i.dataset.p,0),un=c.x.filter(i=>i.dataset.p=='0').map(i=>i.value);
+return{line:`${day(c.a)} – ${day(c.b)}, ${pl(c.n,'ночь','ночи','ночей')}`,total:'от '+tg(c.n*50000+ex),note:(ex?'Домик и баня. ':'Только домик. ')+(un.length?`Цену за остальное (${un.join(', ')}) назовёт администратор.`:'Точную цену назовёт администратор.'),
+msg:`Здравствуйте! Хотим снять домик.\nЗаезд ${day(c.a)}, выезд ${day(c.b)}.\nГостей: ${c.num('g')||1}.${c.x.length?'\nИнтересует: '+c.x.map(i=>i.value).join(', ')+'.':''}\nКакой домик нам подойдёт?`}};</script><script src="../obshee/bron.js"></script></body></html>

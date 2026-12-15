@@ -4,109 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Tau Turahan — демо сайта</title>
-<meta name="description" content="Демо-версия сайта: Дома в горах с личным чаном, баней и костром, 20–25 минут от Алматы">
+<title>Tau Turahan. Дома в горах, 25 минут от Алматы</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oranienbaum&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;700&family=Sofia+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{ --bg:#f3f2f6;--ink:#1d1f33;--mute:#62647a;--line:#d6d6e0;--card:#e5e5ee;--accent:#f0a63a;--on-accent:#1d1f33;--deep:#1b2140;--on-deep:#eceefa;--sky:linear-gradient(#141a38,#3c3f70 60%,#a8698a);--on-sky:#f6f3ff;--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9.5l4 4 8-9' fill='none' stroke='%231d1f33' stroke-width='2.6'/%3E%3C/svg%3E") }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Golos Text",system-ui,sans-serif}
-h1,h2{font-family:Oranienbaum,Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.demo{background:#17201d;color:#e8ece9;font-size:13px;padding:8px 20px;text-align:center}
-.hero{position:relative;min-height:min(820px,94svh);background:var(--sky);color:var(--on-sky);overflow:hidden}
-.hero svg{position:absolute;inset:auto 0 0;width:100%;height:100%;display:block}
-.hero .wrap{position:relative;padding-top:clamp(36px,7vh,72px)}
-h1{font-size:clamp(56px,11vw,138px);letter-spacing:-.015em}
-.lead{font-size:clamp(18px,2.1vw,23px);line-height:1.4;max-width:32em;margin:18px 0 26px;text-wrap:pretty}
-.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;padding:15px 24px;font:600 17px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{filter:brightness(1.07)}
-.facts{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.facts div{flex:1 1 220px;padding:26px 20px 26px 0}
-.facts b{display:block;font:400 30px/1.15 Oranienbaum,serif}
-.facts span{color:var(--mute);font-size:15px}
-.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:56px;padding-block:72px;align-items:start}
-h2{font-size:clamp(36px,5vw,58px)}
-.hint{color:var(--mute);margin:14px 0 22px;max-width:36em}
-.zone{display:flex;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line);cursor:pointer}
-.zone:last-child{border-bottom:1px solid var(--line)}
-.zone input{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:8px;cursor:pointer}
-.zone input:checked{background:var(--accent) var(--tick) center/18px no-repeat;border-color:var(--accent)}
-.zone b{display:block;font:400 27px/1.15 Oranienbaum,serif}
-.zone small{color:var(--mute);font-size:15px}
-.req{position:sticky;top:20px;background:var(--card);border-radius:18px;padding:24px}
-.req h3{margin:0 0 16px;font-size:20px;font-weight:600}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label.f{font-size:14px;color:var(--mute);display:block}
-label.f input{width:100%;min-width:0;margin-top:5px;height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:500 16px "Golos Text",sans-serif;background:var(--bg);color:var(--ink)}
-.chat{background:#e6ddd2;border-radius:12px;padding:16px;margin:16px 0}
-.chat p{background:#d9fdd3;color:#111b21;border-radius:10px 2px 10px 10px;margin:0 0 0 24px;padding:10px 12px;font-size:15px;line-height:1.42;white-space:pre-line;overflow-wrap:anywhere}
-.req .btn{width:100%;text-align:center}
-.note{font-size:13px;color:var(--mute);margin:12px 0 0}
-.photos{background:var(--deep);color:var(--on-deep);padding-block:72px}
-.photos p{max-width:38em;margin:16px 0 30px}
-.slots{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:14px}
-.slot{height:290px;border-radius:14px;border:1.5px dashed currentColor;display:flex;align-items:end;padding:18px;font-size:16px}
-.way{padding-block:72px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:end}
-.way p{margin:16px 0 0;font-size:20px}
-.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:14px}
+:root{--roof:#16302b;--roof2:#21443d;--snow:#f3f6f6;--white:#fff;--ink:#14211e;--mute:#52635e;--line:#cfd9d7;--red:#b4232c;--lamp:#ffd089}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--snow);color:var(--ink);font:400 18px/1.5 "Sofia Sans",system-ui,sans-serif}
+h1,h2,h3,.num{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(46px,6.4vw,88px)}p{margin:0}img{display:block;width:100%;object-fit:cover}a{color:inherit}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.w{width:min(1200px,100% - 48px);margin-inline:auto}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:6px;padding:16px 26px;font:700 18px/1.2 "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#981a23}
+.demo{background:#0c1a17;color:#cfdcd8;font-size:14px;text-align:center;padding:6px 16px}
+
+.hero{position:relative;background:var(--roof);color:#fff;min-height:min(800px,calc(100svh - 33px));display:flex;overflow:hidden}
+.pic{position:absolute;inset:0 0 0 40%;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}
+.pic img{position:absolute;inset:0;height:100%;transition:opacity .7s}
+.pic .z{object-position:50% 72%}.pic .l{object-position:50% 30%;opacity:0}
+.leto .z{opacity:0}.leto .l{opacity:1}
+.hero .w{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-block:34px 44px}
+.top{display:flex;gap:28px;font-weight:500;font-size:17px}.top a{text-decoration:none;padding:6px 0}.top a:hover{text-decoration:underline;text-underline-offset:5px}
+h1{font-size:clamp(88px,13.5vw,196px);line-height:.8;letter-spacing:-.01em}
+.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.4;max-width:22em;margin:26px 0 30px}
+.season{display:inline-flex;background:rgba(12,26,23,.72);border-radius:8px;padding:4px}
+.season button{border:0;background:none;color:#fff;font:500 17px "Sofia Sans",sans-serif;padding:11px 20px;border-radius:5px;cursor:pointer}
+.season [aria-pressed=true]{background:#fff;color:var(--ink)}
+.sw{position:absolute;right:0;bottom:44px}
+
+.in{padding-block:clamp(72px,10vw,136px)}
+.in .g{display:grid;grid-template-columns:7fr 5fr;gap:24px}
+.in .big{height:760px;object-position:50% 9%}.in .col{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.in .txt p{margin-top:22px;font-size:20px;max-width:27em;color:var(--mute)}
+.in .col img{height:420px}
+.in .trio{display:grid;grid-template-columns:5fr 7fr;gap:24px;margin-top:24px}.in .trio img{height:440px}
+.cap{font-size:16px;color:var(--mute);margin-top:8px}
+
+.price{background:var(--white);padding-block:clamp(72px,9vw,120px)}
+.price .g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,88px);align-items:center}
+.price img{height:600px}
+.it{display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line)}
+.it:last-of-type{border-bottom:1px solid var(--line)}.it:first-of-type{margin-top:36px}
+.it h3{font-size:38px}.it .num{font-size:38px;white-space:nowrap}.it p{color:var(--mute);grid-column:1/-1}
+
+.eve{position:relative;background:var(--roof);color:#fff}
+.eve .g{display:grid;grid-template-columns:1fr 1fr}
+.eve .im{min-height:780px;position:relative}.eve .im img{position:absolute;inset:0;height:100%}
+.eve .t{padding:clamp(56px,7vw,104px) clamp(24px,6vw,88px);align-self:center}
+.eve ul{list-style:none;margin:34px 0 0;padding:0}.eve li{padding:17px 0;border-top:1px solid #3d5f57}.eve li b{display:block;font-size:22px;font-weight:700}.eve li span{color:#c0d2cc}
+
+.say{padding-block:clamp(80px,10vw,140px)}
+.say .g{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,7vw,110px);align-items:end}
+.say .num{font-size:clamp(150px,22vw,310px);line-height:.72;color:var(--red)}
+.say p{font-size:20px;color:var(--mute);max-width:32em;margin-top:22px}
+
+.book{background:var(--red);color:#fff;padding-block:clamp(72px,9vw,120px);scroll-margin-top:0}
+.kilim{height:34px;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Cg fill='none' stroke='%23f6dfb4' stroke-width='3'%3E%3Cpath d='M34 3l22 14-22 14L12 17z'/%3E%3Cpath d='M34 11l9 6-9 6-9-6zM0 9l7 8-7 8M68 9l-7 8 7 8'/%3E%3C/g%3E%3C/svg%3E") center/68px 34px repeat-x}
+.book .g{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,72px);align-items:start}
+fieldset{border:0;padding:0;margin:30px 0 0}legend,.f{font-weight:500;font-size:17px;padding:0}
+.ch{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.ch label{position:relative;cursor:pointer}.ch input{position:absolute;opacity:0;inset:0}
+.ch span{display:block;padding:12px 18px;border:1.5px solid #e59a9e;border-radius:6px;font-weight:500}
+.ch input:checked+span{background:#fff;color:var(--red);border-color:#fff}.ch input:focus-visible+span{outline:3px solid var(--lamp);outline-offset:2px}
+.d{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:30px}
+.f input{display:block;width:100%;min-width:0;height:52px;margin-top:8px;border:0;border-radius:6px;padding:0 12px;font:500 17px "Sofia Sans",sans-serif;color:var(--ink);background:#fff}
+.sum{background:#fff;color:var(--ink);border-radius:10px;padding:26px}
+.sum .num{font-size:60px;margin-top:4px}.sum small{font-size:15px;color:var(--mute);display:block;margin-top:6px}
+.msg{background:#dcf8d4;border-radius:10px 10px 2px 10px;padding:14px 16px;white-space:pre-line;font-size:16px;line-height:1.42;margin:20px 0}
+.sum .btn{width:100%}.ok{margin-top:14px;font-size:16px}
+
+.way{position:relative;color:#fff;background:#1b1a26;overflow:hidden}
+.way img{position:absolute;inset:0;height:100%;object-position:50% 58%;opacity:.78}
+.way .w{position:relative;min-height:620px;display:flex;flex-direction:column;justify-content:space-between;padding-block:72px 56px;gap:60px}
+.way h2{text-shadow:0 1px 24px rgba(20,20,40,.35)}
+.way .r{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;font-size:20px;font-weight:500}
+footer{padding:26px 0 34px;font-size:15px;color:var(--mute)}
 .bar{display:none}
-@media(max-width:820px){
- .plan{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
- .req{position:static;padding:20px;margin-inline:-6px}
- .slots{grid-template-columns:1fr 1fr}.slot{height:170px}.slot:first-child{grid-column:1/-1}
- .facts div{flex-basis:100%;padding:16px 0}.facts div+div{border-top:1px solid var(--line)}
- .photos,.way{padding-block:52px}
- .hero{min-height:min(720px,88svh)}
- .bar{display:block;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transition:transform .2s}
- .bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
- footer{padding-bottom:100px}
+
+@media(max-width:860px){
+ .w{width:calc(100% - 40px)}
+ .hero{min-height:calc(100svh - 33px)}
+ .pic{inset:0;clip-path:none}.pic:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,28,38,.78),rgba(10,28,38,.42) 52%,transparent 68%)}
+ .pic .z{object-position:38% 100%}.pic .l{object-position:45% 40%}
+ .hero .w{justify-content:flex-start;gap:34px;padding-block:18px 90px}.top{gap:20px;font-size:16px}
+ h1{font-size:min(30vw,132px)}.lead{margin:20px 0 22px}.sw{left:0;right:auto;bottom:92px}.hero .btn{display:none}
+ .in .g,.in .trio,.price .g,.eve .g,.say .g,.book .g{grid-template-columns:minmax(0,1fr)}
+ .in .big{height:118vw}.in .col{flex-direction:column-reverse}.in .col .txt{order:1}.in .col figure{order:0}
+ .in .g,.in .trio{gap:20px}.in .col img,.in .trio img{height:92vw}
+ .price img{height:100vw}.it h3,.it .num{font-size:31px}
+ .eve .im{min-height:118vw}.d{grid-template-columns:1fr 1fr}.d .f:last-child{grid-column:1/-1}
+ .way .w{min-height:560px}footer{padding-bottom:104px}
+ .bar{display:block;position:fixed;z-index:5;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--snow);transition:transform .2s}.bar .btn{width:100%;text-align:center}.bar.off{transform:translateY(110%);visibility:hidden}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
+figure{margin:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="demo">Демо для Tau Turahan, не официальный сайт</div>
-<header class="hero"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="1144" cy="65" r="2" fill="#fff" opacity=".7"/><circle cx="1387" cy="426" r="2" fill="#fff" opacity=".7"/><circle cx="1146" cy="44" r="2.6" fill="#fff" opacity=".7"/><circle cx="1142" cy="384" r="2.6" fill="#fff" opacity=".7"/><circle cx="1450" cy="160" r="2.6" fill="#fff" opacity=".7"/><circle cx="1170" cy="256" r="1.5" fill="#fff" opacity=".7"/><circle cx="1485" cy="350" r="1.5" fill="#fff" opacity=".7"/><circle cx="1536" cy="87" r="2.6" fill="#fff" opacity=".7"/><circle cx="1398" cy="407" r="2.6" fill="#fff" opacity=".7"/><circle cx="1455" cy="283" r="2" fill="#fff" opacity=".7"/><circle cx="1527" cy="57" r="2.6" fill="#fff" opacity=".7"/><circle cx="1151" cy="152" r="2.6" fill="#fff" opacity=".7"/><circle cx="1024" cy="199" r="2.6" fill="#fff" opacity=".7"/><circle cx="1075" cy="123" r="2.6" fill="#fff" opacity=".7"/><circle cx="1522" cy="397" r="1.5" fill="#fff" opacity=".7"/><circle cx="1299" cy="259" r="2" fill="#fff" opacity=".7"/><circle cx="1041" cy="162" r="2.6" fill="#fff" opacity=".7"/><circle cx="1512" cy="175" r="1.5" fill="#fff" opacity=".7"/><circle cx="1208" cy="428" r="1.5" fill="#fff" opacity=".7"/><circle cx="1287" cy="70" r="2.6" fill="#fff" opacity=".7"/><circle cx="1310" cy="175" r="1.5" fill="#fff" opacity=".7"/><circle cx="1335" cy="51" r="1.5" fill="#fff" opacity=".7"/><circle cx="1205" cy="429" r="2.6" fill="#fff" opacity=".7"/><circle cx="1565" cy="170" r="2.6" fill="#fff" opacity=".7"/><circle cx="1309" cy="261" r="2.6" fill="#fff" opacity=".7"/><circle cx="1572" cy="186" r="2" fill="#fff" opacity=".7"/><circle cx="1384" cy="162" r="2" fill="#fff" opacity=".7"/><circle cx="1257" cy="414" r="2.6" fill="#fff" opacity=".7"/><circle cx="1406" cy="163" r="2" fill="#fff" opacity=".7"/><circle cx="1189" cy="146" r="2.6" fill="#fff" opacity=".7"/><circle cx="1082" cy="302" r="2.6" fill="#fff" opacity=".7"/><circle cx="1162" cy="304" r="1.5" fill="#fff" opacity=".7"/><circle cx="1398" cy="256" r="1.5" fill="#fff" opacity=".7"/><circle cx="1172" cy="188" r="2" fill="#fff" opacity=".7"/><circle cx="1479" cy="342" r="2.6" fill="#fff" opacity=".7"/><circle cx="1466" cy="110" r="2" fill="#fff" opacity=".7"/><circle cx="1018" cy="194" r="1.5" fill="#fff" opacity=".7"/><circle cx="1419" cy="32" r="1.5" fill="#fff" opacity=".7"/><circle cx="1157" cy="26" r="2.6" fill="#fff" opacity=".7"/><circle cx="1479" cy="349" r="1.5" fill="#fff" opacity=".7"/><circle cx="987" cy="402" r="46" fill="#f7edd0"/><polygon fill="#5d5688" points="-40,900 -40,442 53,578 202,499 347,603 463,493 581,565 688,495 856,588 1035,449 1187,576 1305,500 1403,587 1560,487 1700,900"/><polygon fill="#423f70" points="-40,900 -40,569 96,679 256,583 371,686 506,538 648,679 803,562 929,632 1094,586 1231,640 1384,585 1503,634 1601,588 1700,900"/><polygon fill="#2b2e58" points="-40,900 -40,629 78,742 219,625 314,738 399,629 545,719 670,626 745,702 843,654 949,713 1029,620 1149,729 1292,659 1409,739 1495,619 1600,723 1700,900"/><polygon fill="#1b2140" points="-40,900 -40,708 49,783 133,719 196,767 316,735 412,776 504,713 580,779 669,732 778,774 856,725 934,778 1040,719 1124,794 1231,720 1339,768 1432,713 1509,768 1611,727 1675,777 1700,900"/><path fill="#12172f" d="M417 722l18 38h-9l16 52h-50l16 -52h-9z"/><path fill="#12172f" d="M1503 664l30 62h-15l27 86h-83l27 -86h-15z"/><path fill="#12172f" d="M495 673l28 58h-14l25 81h-78l25 -81h-14z"/><path fill="#12172f" d="M1433 690l24 51h-12l22 71h-68l22 -71h-12z"/><path fill="#12172f" d="M1490 734l16 33h-8l14 45h-44l14 -45h-8z"/><path fill="#12172f" d="M1319 693l24 50h-12l21 69h-67l21 -69h-12z"/><path fill="#12172f" d="M1426 692l24 50h-12l22 70h-67l22 -70h-12z"/><path fill="#12172f" d="M1430 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#12172f" d="M1517 691l24 51h-12l22 70h-68l22 -70h-12z"/><path fill="#12172f" d="M494 663l30 63h-15l27 86h-83l27 -86h-15z"/><path fill="#12172f" d="M1441 664l30 62h-15l27 86h-83l27 -86h-15z"/><path fill="#12172f" d="M1599 709l21 43h-10l19 60h-58l19 -60h-10z"/><path fill="#12172f" d="M118 699l23 47h-11l20 66h-63l20 -66h-11z"/><path fill="#12172f" d="M48 689l25 52h-12l22 71h-69l22 -71h-12z"/><path fill="#12172f" d="M28 699l23 47h-11l20 66h-63l20 -66h-11z"/><path fill="#12172f" d="M1372 688l25 52h-12l22 72h-69l22 -72h-12z"/><path fill="#12172f" d="M1595 695l23 49h-12l21 68h-66l21 -68h-12z"/><path fill="#12172f" d="M298 728l17 35h-8l15 49h-47l15 -49h-8z"/><path fill="#12172f" d="M20 731l16 34h-8l15 47h-45l15 -47h-8z"/><path fill="#12172f" d="M224 709l21 43h-10l19 60h-58l19 -60h-10z"/><path fill="#12172f" d="M5 716l19 40h-10l17 56h-54l17 -56h-10z"/><path fill="#12172f" d="M522 697l23 48h-12l21 67h-64l21 -67h-12z"/><path fill="#12172f" d="M1509 732l16 34h-8l14 46h-45l14 -46h-8z"/><path fill="#12172f" d="M316 718l19 39h-9l17 55h-53l17 -55h-9z"/><path fill="#12172f" d="M1204 663l30 63h-15l27 86h-83l27 -86h-15z"/><path fill="#12172f" d="M1129 662l30 63h-15l27 87h-84l27 -87h-15z"/><path fill="#12172f" d="M0 806Q420 770 800 792T1600 780V900H0z"/><g transform="translate(700 806) scale(0.78)"><path fill="#0d1126" d="M0-190L115 0H-115z"/><path fill="#ffc766" d="M0-140L72-14H-72z"/><path stroke="#0d1126" stroke-width="7" d="M0-140V-14M-46-60H46"/></g><g transform="translate(880 812) scale(1.05)"><path fill="#0d1126" d="M0-190L115 0H-115z"/><path fill="#ffc766" d="M0-140L72-14H-72z"/><path stroke="#0d1126" stroke-width="7" d="M0-140V-14M-46-60H46"/></g></svg>
- <div class="wrap"><h1>Tau Turahan</h1><p class="lead">Дома в горах с личным чаном, баней и костром, 20–25 минут от Алматы</p><a class="btn" href="#plan">Собрать свой отдых</a></div>
+<div class="demo">Пробная версия, не официальный сайт Tau Turahan</div>
+<header class="hero" id="hero">
+ <div class="pic"><img class="z" src="img/most-zima.webp" alt="Мостик и дома Tau Turahan в снегу, за ними горы"><img class="l" src="img/most-leto.webp" alt="Тот же мостик и дома летом"></div>
+ <div class="w">
+  <nav class="top" aria-label="Разделы"><a href="#doma">Дома</a><a href="#ceny">Цены</a><a href="#bron">Бронь</a><a href="#put">Дорога</a></nav>
+  <div><h1>Tau<br>Turahan</h1><p class="lead">Дома A-frame в Бескайнаре. Свой чан, баня и костёр в 20–25 минутах от Алматы.</p><a class="btn" href="#bron">Выбрать даты</a></div>
+  <div class="sw"><div class="season" role="group" aria-label="Время года"><button type="button" aria-pressed="true" data-s="zima">Зимой</button><button type="button" aria-pressed="false" data-s="leto">Летом</button></div></div>
+ </div>
 </header>
 <main>
-<div class="wrap facts"><div><b>5 из 5</b><span>рейтинг в 2ГИС, отзывов: 225</span></div><div><b>от 42 000 ₸</b><span>цена из карточки 2ГИС</span></div><div><b>Круглосуточно</b><span>Бескайнар, 1092Б</span></div></div>
-<section class="wrap plan" id="plan">
- <div><h2>Что вам забронировать?</h2><p class="hint">Отметьте всё, что нужно. Заявка соберётся сама.</p><div id="zones"><label class="zone"><input type="checkbox" value="Дом в горах" checked><span><b>Дом в горах</b><small>Для пары, семьи или команды</small></span></label><label class="zone"><input type="checkbox" value="Личный чан" checked><span><b>Личный чан</b><small>Под открытым небом</small></span></label><label class="zone"><input type="checkbox" value="Баня"><span><b>Баня</b><small>После горной прогулки</small></span></label><label class="zone"><input type="checkbox" value="BBQ и кострище"><span><b>BBQ и кострище</b><small>Своя зона у дома</small></span></label><label class="zone"><input type="checkbox" value="Катание на лошадях"><span><b>Катание на лошадях</b><small>Прогулка для взрослых и детей</small></span></label><label class="zone"><input type="checkbox" value="Тимбилдинг"><span><b>Тимбилдинг</b><small>Выезд с коллегами</small></span></label></div></div>
- <form class="req" id="req">
-  <h3>Ваша заявка</h3>
-  <div class="row"><label class="f">Дата<input type="date" id="date"></label><label class="f">Гостей<input type="number" id="guests" min="1" max="2000" value="4" inputmode="numeric"></label></div>
-  <div class="chat"><p id="msg" aria-live="polite"></p></div>
-  <a class="btn" id="send" href="#" target="_blank" rel="noopener">Открыть заявку в WhatsApp</a>
-  <p class="note">Заявка откроется в WhatsApp базы с пометкой «Тест». Она уйдёт, только если нажать «Отправить».</p>
- </form>
+<section class="in w" id="doma">
+ <div class="g"><img class="big" src="img/okno.webp" alt="Гостиная с треугольным окном во всю стену" loading="lazy">
+  <div class="col"><div class="txt"><h2>Окно от пола до самой крыши</h2><p>Внутри тепло, вокруг дерево. Кухня, посуда, бельё и полотенца уже на месте, с собой нужны только продукты и компания.</p></div>
+  <figure><img src="img/spalnya.webp" alt="Спальня с видом на склон" loading="lazy" style="object-position:50% 62%"><p class="cap">Спальня с видом на склон</p></figure></div></div>
+ <div class="trio"><figure><img src="img/kuhnya.webp" alt="Кухня и лестница на второй уровень" loading="lazy" style="object-position:50% 70%"><p class="cap">Кухня и второй уровень</p></figure><figure><img src="img/stol.webp" alt="Обеденный стол и красный ковёр с орнаментом" loading="lazy" style="object-position:50% 80%"><p class="cap">Место, где собираются все</p></figure></div>
 </section>
-<section class="photos"><div class="wrap"><h2>Здесь будут ваши фото</h2><p>В готовой версии на этом месте и на первом экране стоят настоящие фотографии базы.</p><div class="slots"><div class="slot">Дом в горах</div><div class="slot">Личный чан</div><div class="slot">Баня</div></div></div></section>
-<section class="wrap way"><div><h2>Как добраться</h2><p>Бескайнар, 1092Б</p></div><div class="links"><a class="btn" href="https://2gis.kz/almaty/firm/70000001103897553" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a href="https://instagram.com/tauturahan" target="_blank" rel="noopener">Instagram</a></div></section>
+<section class="price" id="ceny"><div class="w g"><img src="img/dom-leto.webp" alt="Дом A-frame с террасой" loading="lazy" style="object-position:50% 55%">
+ <div><h2>Сколько стоит</h2>
+  <div class="it"><h3>Домик A-frame</h3><div class="num">42 000–100 000 ₸</div><p>Треугольный дом с террасой</p></div>
+  <div class="it"><h3>Дом «Комфорт»</h3><div class="num">42 000–100 000 ₸</div><p>Для семьи или компании</p></div>
+  <div class="it"><h3>Беседка</h3><div class="num">50 000 ₸</div><p>Её лучше бронировать заранее</p></div>
+  <p class="cap" style="margin-top:16px">Точная цена зависит от даты. Её подтвердит администратор.</p></div></div></section>
+<section class="eve"><div class="g"><div class="im"><img src="img/vecher.webp" alt="Вечерний стол на террасе, гирлянды и дом с горящими окнами" loading="lazy"></div>
+ <div class="t"><h2>Вечером никуда не надо ехать</h2><ul><li><b>Чан под открытым небом</b><span>Особенно хорош, когда вокруг снег</span></li><li><b>Баня</b><span>После прогулки по горам</span></li><li><b>Мангал и кострище</b><span>Своя зона у дома</span></li><li><b>Катание на лошадях</b><span>Для взрослых и детей</span></li></ul></div></div></section>
+<section class="say w"><div class="g"><div class="num">5,0</div><div><h2>«Если в горы, то только сюда»</h2><p>Из отзыва гостьи, которая приезжала четыре раза. В 2ГИС у Tau Turahan 492 оценки, и чаще всего гости отмечают чистоту, уют и вид.</p></div></div></section>
+<div class="kilim" aria-hidden="true"></div>
+<section class="book" id="bron"><form class="w g" id="form">
+ <div><h2>Когда вас ждать?</h2>
+  <fieldset><legend>Где остановитесь</legend><div class="ch"><label><input type="radio" name="dom" value="домик A-frame" data-p="42000" checked><span>Домик A-frame</span></label><label><input type="radio" name="dom" value="дом «Комфорт»" data-p="42000"><span>Дом «Комфорт»</span></label></div></fieldset>
+  <div class="d"><label class="f">Заезд<input type="date" id="a"></label><label class="f">Выезд<input type="date" id="b"></label><label class="f">Гостей<input type="number" id="n" min="1" max="60" value="4" inputmode="numeric"></label></div>
+  <fieldset><legend>Что добавить</legend><div class="ch"><label><input type="checkbox" name="x" value="чан" checked><span>Чан</span></label><label><input type="checkbox" name="x" value="баня"><span>Баня</span></label><label><input type="checkbox" name="x" value="беседка" data-p="50000"><span>Беседка</span></label><label><input type="checkbox" name="x" value="лошади"><span>Лошади</span></label></div></fieldset></div>
+ <div class="sum"><div id="nights"></div><div class="num" id="total"></div><small id="inc"></small><div class="msg" id="msg"></div><button class="btn" type="submit">Отправить в WhatsApp</button><p class="ok" id="ok" role="status"></p></div>
+</form></section>
+<section class="way" id="put"><img src="img/gory.webp" alt="Заснеженная вершина на закате" loading="lazy"><div class="w"><h2>25 минут,<br>и вы в горах</h2><div class="r"><span>Бескайнар, 1092Б<br>Заезд круглосуточно, по звонку</span><a class="btn" href="https://2gis.kz/almaty/firm/70000001103897553" target="_blank" rel="noopener">Маршрут в 2ГИС</a></div></div></section>
 </main>
-<footer><div class="wrap">Демо подготовил Батрахан. Сведения взяты из открытых карточек 2ГИС и Instagram 15 декабря 2026 года, перед запуском их нужно сверить с базой.</div></footer>
-<div class="bar" id="bar"><a class="btn" href="#req">Перейти к заявке</a></div>
+<footer><div class="w">Пробную версию сделал Батрахан. Фото и цены взяты из карточки 2ГИС в декабре 2026 года.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#bron">Выбрать даты</a></div>
 <script>
-const WA="77051705550",TEL="",NAME="Tau Turahan";
-const $=id=>document.getElementById(id),d=$('date');
-const iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-const now=new Date();d.min=iso(now);const sat=new Date(now);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7||7));d.value=iso(sat);
+const $=i=>document.getElementById(i),iso=t=>new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10),add=(s,k)=>{const t=new Date(s+'T12:00');t.setDate(t.getDate()+k);return iso(t)};
+document.querySelectorAll('.season button').forEach(b=>b.onclick=()=>{$('hero').classList.toggle('leto',b.dataset.s=='leto');document.querySelectorAll('.season button').forEach(x=>x.setAttribute('aria-pressed',x==b))});
+const t=new Date(),today=iso(t);$('a').min=today;$('a').value=add(today,((5-t.getDay()+7)%7)||7);$('b').value=add($('a').value,2);
+const pl=(n,a,b,c)=>n%10==1&&n%100!=11?a:[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?b:c,day=s=>new Date(s+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long'});
 function upd(){
- const z=[...document.querySelectorAll('#zones input:checked')].map(i=>i.value);
- const day=d.value?new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'}):'дату уточню';
- const t=`Здравствуйте! Хочу забронировать отдых в ${NAME}.\n\nЧто нужно: ${z.length?z.map(x=>x.replace(/^[А-ЯЁ](?=[а-яё])/,c=>c.toLowerCase())).join(', '):'подскажите варианты'}\nКогда: ${day}\nГостей: ${$('guests').value||'уточню'}\n\nЕсть ли места и сколько это будет стоить?`;
- $('msg').textContent=t;
- $('send').href=WA?`https://wa.me/${WA}?text=${encodeURIComponent('[Тест с демо-сайта] '+t)}`:`tel:+${TEL}`;
+ const a=$('a').value||today;$('b').min=add(a,1);if(!$('b').value||$('b').value<=a)$('b').value=add(a,1);
+ const b=$('b').value,n=Math.round((new Date(b)-new Date(a))/864e5),d=document.querySelector('[name=dom]:checked'),x=[...document.querySelectorAll('[name=x]:checked')],g=Math.max(1,+$('n').value||1),bes=x.some(i=>i.dataset.p);
+ $('nights').textContent=`${day(a)} – ${day(b)}, ${n} ${pl(n,'ночь','ночи','ночей')}`;
+ $('total').textContent='от '+(n*d.dataset.p+(bes?5e4:0)).toLocaleString('ru-RU')+' ₸';
+ const ex=x.filter(i=>!i.dataset.p).map(i=>i.value);
+ $('inc').textContent=(bes?'Дом и беседка. ':'Только дом. ')+(ex.length?'Цену за остальное ('+ex.join(', ')+') назовёт администратор.':'Точную цену назовёт администратор.');
+ $('msg').textContent=`Здравствуйте! Хочу забронировать ${d.value}.\nЗаезд ${day(a)}, выезд ${day(b)}.\nНас ${g}.${x.length?'\nЕщё нужно: '+x.map(i=>i.value).join(', ')+'.':''}\nЕсть свободные места?`;$('ok').textContent='';
 }
-document.addEventListener('input',upd);$('req').addEventListener('submit',e=>e.preventDefault());upd();
-new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('req'));
+$('form').addEventListener('input',upd);$('form').addEventListener('submit',e=>{e.preventDefault();$('ok').textContent='Это пробная версия, ничего не отправлено. На готовом сайте здесь откроется WhatsApp базы с этой заявкой.'});upd();
+new IntersectionObserver(e=>$('bar').classList.toggle('off',e[0].isIntersecting)).observe($('bron'));
 </script>
-</body>
-</html>
+</body></html>
