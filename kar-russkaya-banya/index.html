@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Русская баня. Баня в Караганде</title><meta name="description" content="Пробная страница: Русская баня, баня в Караганде. Заявка в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../obshee-bani/base.css">
+<style>
+:root{--bg:#f5efe6;--ink:#2b1d14;--acc:#b5552b;--on:#fff;--r:6px;--disp:Prata;--body:"Manrope";--cl:color-mix(in srgb,var(--ink) 35%,transparent);--con:var(--ink);--cink:var(--bg)}
+h1,h2{font-weight:700;line-height:1.02}h2{font-size:clamp(32px,4.4vw,58px)}
+.hero{display:grid;grid-template-columns:6fr 5fr;min-height:min(820px,calc(100svh - 34px))}
+.hero .t{padding:26px clamp(20px,5vw,80px) 56px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.hero img{height:100%}h1{font-size:min(120px,11vw);overflow-wrap:normal}
+.hero .t>div p{font-size:21px;max-width:23em;margin:20px 0 28px}
+
+.st{background:#2b1d14;color:#f5efe6}.st .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-block:48px}.st b{display:block;font:700 clamp(40px,5vw,68px)/1 Prata,serif}
+.gal{padding-block:clamp(70px,9vw,120px)}.gal .g{display:grid;gap:12px;margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:300px}
+.gal figure{overflow:hidden;border-radius:min(var(--r),18px)}.gal img{height:100%}.g1{grid-template-columns:1fr!important;grid-auto-rows:520px!important}.g2{grid-template-columns:1fr 1fr!important;grid-auto-rows:460px!important}
+.g4 figure:first-child,.g5 figure:first-child{grid-row:span 2}
+.book{background:color-mix(in srgb,var(--ink) 7%,var(--bg));padding-block:clamp(70px,9vw,120px)}
+.way .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-block:44px}.way p{margin-top:8px;opacity:.8}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{height:78vw;order:-1}.st .w{grid-template-columns:minmax(0,1fr)}.gal .g{grid-template-columns:1fr 1fr;grid-auto-rows:44vw}.g1,.g2{grid-template-columns:1fr!important;grid-auto-rows:70vw!important}.g4 figure:first-child,.g5 figure:first-child{grid-row:auto}}</style></head><body>
+<div class="demo">Пробная версия, не официальный сайт «Русская баня»</div>
+<header class="hero"><div class="t"><nav class="top"><a href="#bron">Бронь</a><a href="#way">Адрес</a></nav>
+<div><h1>Русская баня</h1><p>Баня в Караганде. Выберите дату, время и сколько вас, и готовая заявка уйдёт администратору в WhatsApp.</p><a class="btn" href="#bron">Забронировать</a></div></div><img src="img/1.webp" alt="Русская баня"></header>
+<main><section class="st"><div class="w"><div><b>4,5</b>в Google по 102 отзывам</div><div><b>WhatsApp</b>заявка сразу приходит администратору</div></div></section><section class="gal w"><h2>Как у нас внутри</h2><div class="g g2"><figure><img src="img/4.webp" alt="Русская баня, фото 2" loading="lazy"></figure><figure><img src="img/6.webp" alt="Русская баня, фото 3" loading="lazy"></figure></div></section>
+<section class="book" id="bron"><form class="w bg" id="form"><div><h2>Когда к вам ждать?</h2>
+<div class="d"><label class="f">Дата<input type="date" id="a"></label><label class="f">Время<select id="t"><option>00:00</option><option>01:00</option><option>02:00</option><option>03:00</option><option>04:00</option><option>05:00</option><option>06:00</option><option>07:00</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option selected>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option></select></label><label class="f">Часов<input type="number" id="h" min="1" max="12" value="2" inputmode="numeric"></label><label class="f">Гостей<input type="number" id="g" min="1" max="40" value="4" inputmode="numeric"></label></div>
+<fieldset><legend>Пожелания</legend><div class="ch"><label><input type="checkbox" name="x" value="нужны полотенца"><span>Нужны полотенца</span></label><label><input type="checkbox" name="x" value="празднуем день рождения"><span>Празднуем день рождения</span></label><label><input type="checkbox" name="x" value="будем с детьми"><span>Будем с детьми</span></label></div></fieldset></div>
+<div class="sum"><div id="line"></div><div class="num" id="total"></div><small id="inc"></small><div class="msg" id="msg"></div><button class="btn" type="submit">Отправить в WhatsApp</button><p class="ok" id="ok" role="status"></p></div></form></section>
+<section class="way" id="way"><div class="w"><div><h2>ул. Белинского 10/1</h2><p>Караганда</p></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Русская+баня+ул.+Белинского+10/1+Караганда" target="_blank" rel="noopener">Маршрут</a></div></section></main>
+<footer><div class="w">Пробную версию сделал Батрахан. Фото и данные взяты из карточки Google Карт в декабре 2026 года.</div></footer>
+<div class="bar" id="bar"><a class="btn" href="#bron">Забронировать</a></div>
+<script>window.BRON=c=>({line:`${c.day[0].toUpperCase()+c.day.slice(1)}, с ${c.t}`,total:pl(c.h,'час','часа','часов')+', '+pl(c.g,'гость','гостя','гостей'),note:'Свободное время и цену администратор подтвердит в ответ.',
+msg:`Здравствуйте! Хотим забронировать баню ${c.v}, с ${c.t}, на ${pl(c.h,'час','часа','часов')}. Гостей: ${c.g}.${c.x.length?'\nЕщё: '+c.x.join(', ')+'.':''}\nСвободно?`});</script><script src="../obshee-bani/bron.js"></script></body></html>
